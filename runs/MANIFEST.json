@@ -1,5 +1,5 @@
 {
- "commit": "b9cfee29a16fc09fc1f99cf3362a82fce6030fc3",
+ "commit": "b13f855563a7b236cee486ab5b70feef197aeebc",
  "uncommitted_changes": false,
  "environment": {
   "python": "3.12.13",
@@ -6114,7 +6114,7 @@
   "superseded/pick_v4_before_zheng_post.json": "f15251b38de10703362d26617940a93e0f3ef9c8c34bbe9c7d5adfabeb28b3a4"
  },
  "outputs": {
-  "fig_anatomy.tex": "ce46bb1c46b15edbe69a05b173d35d4d682f6340671be331fe7e19bed305216e",
+  "fig_anatomy.tex": "c0137b48207953ecd0dcb751bc2bcb698c3fd2685e22f5aa47a29a20d1b1cfaa",
   "fig_bler.tex": "3f40a7882c0fe33aa37febff2000c1ed940b120fce5f7f8f89f4814a0e0b971d",
   "fig_diag.tex": "d754eecacec687f74a27b55a0d0e67e70da08cdc93929b2fb82823d883ee8281",
   "fig_forest.tex": "876c8feae5372ec8d81dce0ed5c54f29a25a0ed8e1f64e8f7baa29756ebc6fff",
@@ -6366,5 +6366,5 @@
    "mismatched": 0
   }
  },
- "manuscript_pdf_sha256": "8561ccbfe0e66af0637cbdb2e0bdc43a93362eded3804c72174e323f26a07db0"
+ "manuscript_pdf_sha256": "aebc8b016fc0f2312c5b4f32860e5506acd431ddc8ef27b78b650be9259508a2"
 }
