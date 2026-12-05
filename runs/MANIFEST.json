@@ -1,5 +1,5 @@
 {
- "commit": "60722826f5707fcba98c414c55742dad9847dd7c",
+ "commit": "66414d458703440239ce9119b18dba39c66d0627",
  "uncommitted_changes": false,
  "environment": {
   "python": "3.12.13",
@@ -4979,7 +4979,7 @@
   },
   "r_cx": {
    "sha256": "674049c75fd1bb8989481e1917f2e5e51f5f76eb1f4c4dfc1c76a7798ad75e52",
-   "spec_sha256": "85d19ba0bfb6812cc4ebd36b9aadd8ae6849f2d0b774a19bd254a2b852bf684a",
+   "spec_sha256": "269f062c4e60f74504512d2ebd51e665d2203e1ce4f935c437abdb42d6a35634",
    "records": 300,
    "failed_total": 0,
    "points": [
@@ -6085,13 +6085,13 @@
   "paired.json": "9230fc9b8aeda5616d68aa7396b402e08dd9df743561efb42b2f33407ba4769f",
   "tune_v2_choice.json": "01b2a8fbac40bb99b82e95769dc99e3b3b4579c956bcb1f14c9a5df96124a74c",
   "tune_v5_choice.json": "d1b988184d6bef42ca917d352af0fadafd174045091edbd8970c4166ea399606",
-  "pick_v4.json": "77b0d8901de1b396fd0e6b465d98f33e9675953cb573fdcbe8d4b6e80e06ce1f",
+  "pick_v4.json": "e8fada13f789a7d13afc2fbca08b0cf2a384e874ac15d45d3f7fa2ff70234ba9",
   "forest_v2.json": "1230459d571d0f86589c258eaa4420f8faa44615c5e8ee0634a1179da37f695e",
   "physical_mapping.json": "68d2a9ef172b5cdab7a60556cb56a20480e48203939f165eadb5b79e2c624113",
   "fig_main_meta.json": "6b126e54510d6df3085bbd5df67c39eb4b3a4f817fb9c8117c129308ada164ba",
   "fig_diag_meta.json": "35971cfd91005c11a329a77f8c968a7206f268a58d46e2362339a0c6644e640d",
   "REPLAY.json": "21894ca276a06243ba30045e2d3f4746da33a402876de820cf389348708d002d",
-  "superseded/pick_v4_before_zheng_post.json": "b2fab79a63427a361d478fcbdf753aff42c49ab2d1ae5b575dda3e3bc4a89ce1"
+  "superseded/pick_v4_before_zheng_post.json": "f15251b38de10703362d26617940a93e0f3ef9c8c34bbe9c7d5adfabeb28b3a4"
  },
  "outputs": {
   "fig_anatomy.tex": "ce46bb1c46b15edbe69a05b173d35d4d682f6340671be331fe7e19bed305216e",
@@ -6342,5 +6342,5 @@
    "mismatched": 0
   }
  },
- "manuscript_pdf_sha256": "a67b3ebebd1b518c08799844e3e2e71d2c362e0744fd99fcbbabb1afbbb5c2c4"
+ "manuscript_pdf_sha256": "99adce39dfdddecaa0a3275d4b1a9fb1664e047b57ebdfccfd1e5b34e81fb13c"
 }
