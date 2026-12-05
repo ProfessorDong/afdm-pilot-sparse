@@ -1,0 +1,107 @@
+{
+ "trials": 200,
+ "procs": 4,
+ "seed0": 1,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 0,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 2,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 4,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 6,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 8,
+   "trials": 400,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 10,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 12,
+   "trials": 400,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 14,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 16,
+   "trials": 400,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  },
+  {
+   "snr_db": 20,
+   "trials": 200,
+   "Bp": 1,
+   "receivers": [
+    "conv"
+   ],
+   "ss_box": true
+  }
+ ],
+ "name": "r_ss_main"
+}

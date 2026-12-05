@@ -1,0 +1,40 @@
+{
+ "trials": 200,
+ "procs": 18,
+ "seed0": 1,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 8,
+   "trials": 400,
+   "spf_eps": 0.5,
+   "spf_K": 2,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track",
+    "genie-spf-track"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "trials": 200,
+   "spf_eps": 0.5,
+   "spf_K": 2,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track",
+    "genie-spf-track"
+   ]
+  }
+ ],
+ "name": "r_main_spf"
+}

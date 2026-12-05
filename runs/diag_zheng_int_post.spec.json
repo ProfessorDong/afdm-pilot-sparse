@@ -1,0 +1,34 @@
+{
+ "name": "diag_zheng_int_post",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "reacq_every": 4,
+  "nmse": true,
+  "frac_delay": false
+ },
+ "grid": [
+  {
+   "snr_db": 20,
+   "receivers": [
+    "genie",
+    "zheng"
+   ],
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "zh_noise": "post"
+  }
+ ],
+ "patch": "integer_doppler",
+ "note": "held-out; re-run of diag_zheng_int with the re-tuned noise-only variant (zheng_post.py)",
+ "code_sha": "978ed116e3695dd94e4eb72a9c76c505b82d88eaff611371679a78ec6625173c"
+}

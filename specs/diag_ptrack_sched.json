@@ -1,0 +1,65 @@
+{
+ "name": "diag_ptrack_sched",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 970001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 12,
+   "reacq_sched_data": false,
+   "receivers": [
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "reacq_sched_data": true,
+   "receivers": [
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "born_frac": 0.25,
+   "reacq_sched_data": false,
+   "receivers": [
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "born_frac": 0.25,
+   "reacq_sched_data": true,
+   "receivers": [
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "born_frac": 0.5,
+   "reacq_sched_data": false,
+   "receivers": [
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "born_frac": 0.5,
+   "reacq_sched_data": true,
+   "receivers": [
+    "ptrack4"
+   ]
+  }
+ ],
+ "note": "Held-out check: periodic pilots (K = 4) + tracker with the evaluated re-acquisition schedule (scheduled searches fall on pilot blocks and are skipped) against a schedule that counts data blocks only; reference channel at 12 dB and paths born at 10 dB."
+}

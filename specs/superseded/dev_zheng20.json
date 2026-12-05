@@ -1,0 +1,397 @@
+{
+ "name": "dev_zheng20",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "receivers": [
+    "zheng"
+   ]
+  }
+ ],
+ "note": "Held-out re-tuning of the estimator of Zheng et al. with the 20 iterations of its evaluation (dev_zheng/dev_zheng_ext used its published 3): the same (eps, M) grid and channels."
+}

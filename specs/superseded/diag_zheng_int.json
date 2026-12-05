@@ -1,0 +1,31 @@
+{
+ "name": "diag_zheng_int",
+ "trials": 40,
+ "procs": 2,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "grid": [
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "receivers": [
+    "genie",
+    "zheng"
+   ]
+  }
+ ],
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "reacq_every": 4,
+  "zh_iters": 20,
+  "nmse": true,
+  "frac_delay": false
+ },
+ "patch": "integer_doppler",
+ "note": "held-out; Zheng et al. on its own model: integer delays and Doppler shifts (diag_grid.py)"
+}

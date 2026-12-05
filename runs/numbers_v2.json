@@ -1,0 +1,1882 @@
+{
+ "NumGuardChirps": {
+  "tex": "175",
+  "source": "MBAFDM().zero_set: reserved region |Z|",
+  "value": 175
+ },
+ "NumCombReserved": {
+  "tex": "168",
+  "source": "engine.ofdm_comb_system: (l_max+1)(4(alpha_max+xi)+1) tones",
+  "value": 168
+ },
+ "NumCdlAsaMin": {
+  "tex": "8",
+  "source": "channels.CDL: smallest cluster ASA of CDL-A..E (deg)",
+  "value": 8.0
+ },
+ "NumCdlAsaMax": {
+  "tex": "22",
+  "source": "channels.CDL: largest cluster ASA of CDL-A..E (deg)",
+  "value": 22.0
+ },
+ "NumEminPilot": {
+  "tex": "123",
+  "source": "Cor. 2 rule, P=4, rho0=1/4",
+  "value": 123.02381524587724
+ },
+ "NumCohAngleDeg": {
+  "tex": "0.75",
+  "source": "Prop. coherence, 12 dB, Pc=1/4, rho0=1/4, kmax=3",
+  "value": 0.7517754281816972
+ },
+ "NumCohSigmaKappa": {
+  "tex": "0.039",
+  "source": "Prop. coherence, sigma_kappa bound at 12 dB",
+  "value": 0.039362869372082346
+ },
+ "NumTrainMoveM": {
+  "tex": "2.5",
+  "source": "HSR mapping: v * 16 blocks",
+  "value": 2.4770986995762714
+ },
+ "NumFrameLongMs": {
+  "tex": "65",
+  "source": "HSR mapping: duration of the longest frame of m_frame (B = 64)",
+  "value": 65.0
+ },
+ "NumDelayDriftNs": {
+  "tex": "8.3",
+  "source": "HSR mapping: largest delay change over a frame",
+  "value": 8.26271186440678
+ },
+ "NumSamplePeriodUs": {
+  "tex": "1.95",
+  "source": "HSR mapping: sample period 1/(N df)",
+  "value": 1.953125
+ },
+ "NumPairCohDb": {
+  "tex": "1.9",
+  "source": "Prop. coherence for a two-ray pair, dk=0.1, 12 dB",
+  "value": 1.9297847778563995
+ },
+ "NumJointPairTwoDb": {
+  "tex": "\\ensuremath{-11}",
+  "source": "checks.joint_rho: mean rho_J (relative to the noise), equal-power pair, equal delay, dk=0.1, L=2, 400 draws",
+  "value": -11.232583510355914
+ },
+ "NumExclAperturePct": {
+  "tex": "$+0.0\\%$\\,$[-1.1,+1.4]$",
+  "source": "dev_excl dk=0.1, 60 paired frames"
+ },
+ "NumExclMinPct": {
+  "tex": "$-0.9\\%$",
+  "source": "dev_excl min over 5 points"
+ },
+ "NumExclMaxPct": {
+  "tex": "$+0.1\\%$",
+  "source": "dev_excl max over 5 points"
+ },
+ "NumPilotWindow": {
+  "tex": "88",
+  "source": "MBAFDM().W: chirps of the pilot response window",
+  "value": 88
+ },
+ "NumSpMaxM": {
+  "tex": "4",
+  "source": "largest M with disjoint windows (N/M >= |W|, M | N)",
+  "value": 4
+ },
+ "NumZhFortyChanged": {
+  "tex": "0",
+  "source": "held-out frames whose zheng throughput differs between 40 and 30 iterations, 12 dB",
+  "value": 0
+ },
+ "NumZhCheckFrames": {
+  "tex": "40",
+  "source": "held-out frames of the iteration check",
+  "value": 40
+ },
+ "NumZhItMax": {
+  "tex": "40",
+  "source": "dev_zheng_post_iter: largest iteration count of the check",
+  "value": 40
+ },
+ "NumZhItTpChosen": {
+  "tex": "0.400",
+  "source": "held-out zheng throughput, 30 (chosen) iterations, 12 dB",
+  "value": 0.40048076923076914
+ },
+ "NumZhKChangedSnrs": {
+  "tex": "4 and 20",
+  "source": "pick_v4 zheng: tuning SNRs where k = 3 was not kept"
+ },
+ "NumZhKNew": {
+  "tex": "2",
+  "source": "pick_v4 zheng: the threshold coefficient chosen where 3 was not kept (one value expected)"
+ },
+ "NumTuneFramesMin": {
+  "tex": "30",
+  "source": "min frames per configuration over the tuning sweeps",
+  "value": 30
+ },
+ "NumTuneFramesMax": {
+  "tex": "40",
+  "source": "max frames per configuration over the tuning sweeps",
+  "value": 40
+ },
+ "NumZhIters": {
+  "tex": "30",
+  "source": "pick_v4: iterations of the published estimator",
+  "value": 30
+ },
+ "NumSpfLatMin": {
+  "tex": "1",
+  "source": "pick_v4 spf: K - 1, min over 8-20 dB",
+  "value": 1
+ },
+ "NumSpfLatMax": {
+  "tex": "3",
+  "source": "pick_v4 spf: K - 1, max over 8-20 dB",
+  "value": 3
+ },
+ "NumSpItGainPct": {
+  "tex": "$+0.3\\%$",
+  "source": "tune_v2-v6 sp at 8 dB: 20 vs 16 iterations, eps 0.2, M 1, 30 paired frames"
+ },
+ "NumSpItMax": {
+  "tex": "20",
+  "source": "pick_v3 sp at 8 dB: chosen (largest) iteration count",
+  "value": 20
+ },
+ "NumZhItTpZero": {
+  "tex": "0.163",
+  "source": "held-out zheng throughput, 0 iterations, 12 dB",
+  "value": 0.1634314903846154
+ },
+ "NumZhItTpThree": {
+  "tex": "0.377",
+  "source": "held-out zheng throughput, 3 iterations, 12 dB",
+  "value": 0.3769230769230769
+ },
+ "NumZhItTpTwelve": {
+  "tex": "0.396",
+  "source": "held-out zheng throughput, 12 iterations, 12 dB",
+  "value": 0.39606370192307694
+ },
+ "NumZhItTpTwenty": {
+  "tex": "0.396",
+  "source": "held-out zheng throughput, 20 iterations, 12 dB",
+  "value": 0.39606370192307694
+ },
+ "NumZhItTpForty": {
+  "tex": "0.400",
+  "source": "held-out zheng throughput, 40 iterations, 12 dB",
+  "value": 0.40048076923076925
+ },
+ "NumZhFortyGainPct": {
+  "tex": "$+0.0\\%$",
+  "source": "held-out: 40 vs 30 (chosen) iterations, 12 dB"
+ },
+ "NumSpfMWinSnr": {
+  "tex": "8",
+  "source": "dev_spf_m: SNR whose pick moved to M = 2",
+  "value": 8
+ },
+ "NumSpfMWinM": {
+  "tex": "2",
+  "source": "dev_spf_m: the chosen M there",
+  "value": 2
+ },
+ "NumSpfMWinCi": {
+  "tex": "$+0.8\\%$\\,$[-1.4,+3.3]$",
+  "source": "dev_spf_m: M = 2 vs M = 1 at the chosen (eps, K), 8 dB, paired"
+ },
+ "NumSpfMChangeMin": {
+  "tex": "$-3.7\\%$",
+  "source": "dev_spf_m: M = 2, 4 vs M = 1, min over 6 points"
+ },
+ "NumSpfMChangeMax": {
+  "tex": "$+0.8\\%$",
+  "source": "dev_spf_m: M = 2, 4 vs M = 1, max over 6 points"
+ },
+ "NumSpfMSigCount": {
+  "tex": "0",
+  "source": "dev_spf_m: points where M > 1 is ahead with a 95% interval above zero",
+  "value": 0
+ },
+ "NumSpfMPoints": {
+  "tex": "6",
+  "source": "dev_spf_m: checked points",
+  "value": 6
+ },
+ "NumSpfMSnrs": {
+  "tex": "4, 8 and 12",
+  "source": "dev_spf_m: SNRs of the checks"
+ },
+ "NumSpfCeilSnrs": {
+  "tex": "16 and 20",
+  "source": "pick_v4 spf: tuning SNRs at the throughput ceiling with M = 1"
+ },
+ "NumQamSpfMWinSnrs": {
+  "tex": "10, 18 and 24",
+  "source": "dev_qam_m: SNRs where M = 2 had the highest mean at the M = 1 choice"
+ },
+ "NumQamSpfMWinM": {
+  "tex": "2",
+  "source": "dev_qam_m: that M",
+  "value": 2
+ },
+ "NumQamSpfMChangeMin": {
+  "tex": "$-5.9\\%$",
+  "source": "dev_qam_m: M = 2, 4 vs M = 1, min over 8 points"
+ },
+ "NumQamSpfMChangeMax": {
+  "tex": "$+2.6\\%$",
+  "source": "dev_qam_m: M = 2, 4 vs M = 1, max over 8 points"
+ },
+ "NumQamSpfMSigCount": {
+  "tex": "0",
+  "source": "dev_qam_m: points where M > 1 is ahead with a 95% interval above zero",
+  "value": 0
+ },
+ "NumQamSpfMPoints": {
+  "tex": "8",
+  "source": "dev_qam_m: checked points",
+  "value": 8
+ },
+ "NumQamSpfMSnrs": {
+  "tex": "10, 14, 18 and 24",
+  "source": "dev_qam_m: SNRs of the checks"
+ },
+ "NumSpfCoordFrames": {
+  "tex": "40",
+  "source": "dev_spf_m8: held-out frames per configuration",
+  "value": 40
+ },
+ "NumQamSptMList": {
+  "tex": "1, 2, 1, 1",
+  "source": "pick_v4 qam: chosen M per tuning SNR, sp-track"
+ },
+ "NumQamTuneSnrs": {
+  "tex": "10, 14, 18 and 24",
+  "source": "pick_v4 qam: tuning SNRs"
+ },
+ "NumQamSpfCoordFrames": {
+  "tex": "40",
+  "source": "dev_qam_m2/m3: held-out frames per configuration",
+  "value": 40
+ },
+ "NumZhIntBlockPct": {
+  "tex": "100\\%",
+  "source": "diag_zheng_int_post: zheng, share of the 640 data blocks decoded, 20 dB",
+  "value": 100.0
+ },
+ "NumZhIntNmseDb": {
+  "tex": "\\ensuremath{-30.3}",
+  "source": "diag_zheng_int_post: zheng channel NMSE (dB), 20 dB",
+  "value": -30.320811671331956
+ },
+ "NumZhFracBlockPct": {
+  "tex": "52\\%",
+  "source": "diag_zheng_frac_post: zheng, share of the 640 data blocks decoded, 20 dB",
+  "value": 52.5
+ },
+ "NumZhFracNmseDb": {
+  "tex": "\\ensuremath{-7.2}",
+  "source": "diag_zheng_frac_post: zheng channel NMSE (dB), 20 dB",
+  "value": -7.192394949135697
+ },
+ "NumZhDiagSnr": {
+  "tex": "20",
+  "source": "diag_zheng_int_post/frac_post: SNR (dB)",
+  "value": 20
+ },
+ "NumZhDiagFrames": {
+  "tex": "40",
+  "source": "diag_zheng_int_post/frac_post: frames per channel model",
+  "value": 40
+ },
+ "NumBornQOverPtrackCi": {
+  "tex": "$+0.4\\%$\\,$[-2.7,+3.3]$",
+  "source": "m_robust born 0.25: track vs ptrack4, 200 paired frames"
+ },
+ "NumBornQOverConvCi": {
+  "tex": "$+21.4\\%$\\,$[+15.1,+27.5]$",
+  "source": "m_robust born 0.25: track vs conv-da, 200 paired frames"
+ },
+ "NumBornQWinGainCi": {
+  "tex": "$+2.1\\%$\\,$[+1.0,+3.4]$",
+  "source": "m_robust born 0.25: window 8 + re-acquisition every block vs track"
+ },
+ "NumBornHOverPtrackCi": {
+  "tex": "$-8.6\\%$\\,$[-13.7,-4.0]$",
+  "source": "m_robust born 0.5: track vs ptrack4, 200 paired frames"
+ },
+ "NumBornHOverConvCi": {
+  "tex": "$-10.0\\%$\\,$[-18.2,-1.9]$",
+  "source": "m_robust born 0.5: track vs conv-da, 200 paired frames"
+ },
+ "NumBornHWinGainCi": {
+  "tex": "$+4.7\\%$\\,$[+2.3,+7.3]$",
+  "source": "m_robust born 0.5: window 8 + re-acquisition every block vs track"
+ },
+ "NumDriftTenOverPtrackCi": {
+  "tex": "$+8.9\\%$\\,$[+7.0,+10.8]$",
+  "source": "m_robust drift 0.01: track vs ptrack4, 200 paired frames"
+ },
+ "NumDriftTwentyOverPtrackCi": {
+  "tex": "$+8.4\\%$\\,$[+6.1,+10.9]$",
+  "source": "m_robust drift 0.02: track vs ptrack4, 200 paired frames"
+ },
+ "NumPnHiTrackPct": {
+  "tex": "78\\%",
+  "source": "m_robust largest phase noise: track / genie",
+  "value": 78.43239280054871
+ },
+ "NumPnHiGenieDetPct": {
+  "tex": "60\\%",
+  "source": "m_robust largest phase noise: genie-det / genie",
+  "value": 60.289491733875735
+ },
+ "NumPnHiConvPct": {
+  "tex": "66\\%",
+  "source": "m_robust largest phase noise: conv-da / genie",
+  "value": 66.09351718265887
+ },
+ "NumDriftHiTrackPct": {
+  "tex": "71\\%",
+  "source": "m_robust drift 0.02: track / genie",
+  "value": 70.97403360357187
+ },
+ "NumDriftHiWinPct": {
+  "tex": "95\\%",
+  "source": "m_robust drift 0.02: window 6 / genie (same frames)",
+  "value": 95.25320173892611
+ },
+ "NumDriftHiRatePct": {
+  "tex": "98\\%",
+  "source": "m_robust drift 0.02: Doppler-rate model / genie (same frames)",
+  "value": 97.75349547644227
+ },
+ "NumSpFromGainCi": {
+  "tex": "$+2.2\\%$\\,$[+0.5,+4.2]$",
+  "source": "m_main sp-track vs track at 10 dB, paired, 200 frames"
+ },
+ "NumRetTrials": {
+  "tex": "1000",
+  "source": "theory_check e4: trials per point (weak path next to a strong one)",
+  "value": 1000
+ },
+ "NumQamSpDiagFrames": {
+  "tex": "40",
+  "source": "diag_qam_sp: frames per SNR",
+  "value": 40
+ },
+ "NumQamSpKeepMin": {
+  "tex": "72\\%",
+  "source": "diag_qam_sp: sp-track / genie-sp, min over [20, 24] dB",
+  "value": 71.88498402555912
+ },
+ "NumQamSpKeepMax": {
+  "tex": "83\\%",
+  "source": "diag_qam_sp: sp-track / genie-sp, max over [20, 24] dB",
+  "value": 82.8125
+ },
+ "NumQamSpNmseGapMin": {
+  "tex": "0.9",
+  "source": "diag_qam_nmse: median NMSE sp-track minus track (dB), min over [20, 24]",
+  "value": 0.9235321455820653
+ },
+ "NumQamSpNmseGapMax": {
+  "tex": "2.8",
+  "source": "diag_qam_nmse: median NMSE sp-track minus track (dB), max over [20, 24]",
+  "value": 2.7702169831256427
+ },
+ "NumSpKeepQpskFrom": {
+  "tex": "12",
+  "source": "QPSK sp-track / genie-sp: lower end of the SNR range",
+  "value": 12
+ },
+ "NumSpKeepQpskMin": {
+  "tex": "99\\%",
+  "source": "QPSK sp-track (m_main) / genie-sp (r_main_add), paired, min from 12 dB",
+  "value": 99.29010884997633
+ },
+ "NumPtSchedMaxPct": {
+  "tex": "0.2\\%",
+  "source": "diag_ptrack_sched: max |relative throughput change| of ptrack4 over the conditions",
+  "value": 0.15587114651886003
+ },
+ "NumPtSchedChanged": {
+  "tex": "3",
+  "source": "diag_ptrack_sched: frames whose throughput changed",
+  "value": 3
+ },
+ "NumPtSchedTotal": {
+  "tex": "120",
+  "source": "diag_ptrack_sched: paired frames over all conditions",
+  "value": 120
+ },
+ "NumZhPostEightCi": {
+  "tex": "$+78.7\\%$\\,$[+46.8,+156.5]$",
+  "source": "dev_zheng_var: zheng, noise-only LMMSE weights after the first iteration vs Lemma 2, 8 dB, paired over 40 held-out frames"
+ },
+ "NumZhPostTwelveCi": {
+  "tex": "$+21.9\\%$\\,$[+11.6,+35.7]$",
+  "source": "dev_zheng_var: zheng, noise-only LMMSE weights after the first iteration vs Lemma 2, 12 dB, paired over 40 held-out frames"
+ },
+ "NumZhPostSixteenCi": {
+  "tex": "$+5.4\\%$\\,$[-0.3,+12.1]$",
+  "source": "dev_zheng_var: zheng, noise-only LMMSE weights after the first iteration vs Lemma 2, 16 dB, paired over 40 held-out frames"
+ },
+ "NumZhPostTwentyCi": {
+  "tex": "$-2.8\\%$\\,$[-9.7,+3.6]$",
+  "source": "dev_zheng_var: zheng, noise-only LMMSE weights after the first iteration vs Lemma 2, 20 dB, paired over 40 held-out frames"
+ },
+ "NumZhVarFrames": {
+  "tex": "40",
+  "source": "dev_zheng_var: held-out frames per SNR",
+  "value": 40
+ },
+ "NumOverSpfMinPct": {
+  "tex": "$-3.0\\%$",
+  "source": "r_main_add vs m_main track, min over [6, 8, 10, 12, 14, 16, 20]"
+ },
+ "NumOverSpfMaxPct": {
+  "tex": "$+8.7\\%$",
+  "source": "r_main_add vs m_main track, max over [6, 8, 10, 12, 14, 16, 20]"
+ },
+ "NumOverSpfEightCi": {
+  "tex": "$+3.4\\%$\\,$[+1.8,+5.0]$",
+  "source": "paired, 400 frames, 8 dB"
+ },
+ "NumOverSpfTwelveCi": {
+  "tex": "$-1.7\\%$\\,$[-2.8,-0.6]$",
+  "source": "paired, 400 frames, 12 dB"
+ },
+ "NumOverSpfSixteenCi": {
+  "tex": "$-2.4\\%$\\,$[-3.0,-2.1]$",
+  "source": "paired, 400 frames, 16 dB"
+ },
+ "NumSpfBehindFrom": {
+  "tex": "12",
+  "source": "r_main_add: proposed significantly behind spf-track from this SNR on",
+  "value": 12
+ },
+ "NumOverCombMinPct": {
+  "tex": "$-1.4\\%$",
+  "source": "r_main_add vs m_main track, min over [6, 8, 10, 12, 14, 16, 20]"
+ },
+ "NumOverCombMaxPct": {
+  "tex": "$+0.5\\%$",
+  "source": "r_main_add vs m_main track, max over [6, 8, 10, 12, 14, 16, 20]"
+ },
+ "NumOverCombEightCi": {
+  "tex": "$+0.3\\%$\\,$[-1.2,+1.8]$",
+  "source": "paired, 400 frames, 8 dB"
+ },
+ "NumOverCombTwelveCi": {
+  "tex": "$-0.02\\%$\\,$[-1.0,+1.1]$",
+  "source": "paired, 400 frames, 12 dB"
+ },
+ "NumOverCombSixteenCi": {
+  "tex": "$-0.4\\%$\\,$[-0.9,-0.03]$",
+  "source": "paired, 400 frames, 16 dB"
+ },
+ "NumOverZhengMinPct": {
+  "tex": "$+69.7\\%$",
+  "source": "r_main_add vs m_main track, min over [6, 8, 10, 12, 14, 16, 20]"
+ },
+ "NumOverZhengMaxPct": {
+  "tex": "$+1011.6\\%$",
+  "source": "r_main_add vs m_main track, max over [6, 8, 10, 12, 14, 16, 20]"
+ },
+ "NumOverZhengEightCi": {
+  "tex": "$+509.2\\%$\\,$[+380.8,+712.4]$",
+  "source": "paired, 200 frames, 8 dB"
+ },
+ "NumOverZhengTwelveCi": {
+  "tex": "$+120.6\\%$\\,$[+96.7,+149.2]$",
+  "source": "paired, 200 frames, 12 dB"
+ },
+ "NumOverZhengSixteenCi": {
+  "tex": "$+70.3\\%$\\,$[+57.0,+87.0]$",
+  "source": "paired, 200 frames, 16 dB"
+ },
+ "NumGenieSpEightPct": {
+  "tex": "$-0.9\\%$",
+  "source": "genie-sp relative to genie (pilot-sparse frame), 8 dB"
+ },
+ "NumGenieSpSixteenPct": {
+  "tex": "$+2.1\\%$",
+  "source": "genie-sp relative to genie (pilot-sparse frame), 16 dB"
+ },
+ "NumGenieSpTwentyPct": {
+  "tex": "$+2.3\\%$",
+  "source": "genie-sp relative to genie (pilot-sparse frame), 20 dB"
+ },
+ "NumGenieSpfEightPct": {
+  "tex": "$-2.1\\%$",
+  "source": "genie-spf-track relative to genie (pilot-sparse frame), 8 dB"
+ },
+ "NumGenieSpfSixteenPct": {
+  "tex": "$+2.2\\%$",
+  "source": "genie-spf-track relative to genie (pilot-sparse frame), 16 dB"
+ },
+ "NumGenieSpfTwentyPct": {
+  "tex": "$+2.3\\%$",
+  "source": "genie-spf-track relative to genie (pilot-sparse frame), 20 dB"
+ },
+ "NumGenieCombEightPct": {
+  "tex": "$+0.5\\%$",
+  "source": "genie-ofdm-comb relative to genie (pilot-sparse frame), 8 dB"
+ },
+ "NumGenieCombSixteenPct": {
+  "tex": "$+0.1\\%$",
+  "source": "genie-ofdm-comb relative to genie (pilot-sparse frame), 16 dB"
+ },
+ "NumGenieCombTwentyPct": {
+  "tex": "$+0.1\\%$",
+  "source": "genie-ofdm-comb relative to genie (pilot-sparse frame), 20 dB"
+ },
+ "NumZhengMaxTp": {
+  "tex": "0.54",
+  "source": "r_main_add zheng, best SNR",
+  "value": 0.5382932692307693
+ },
+ "NumZhengGenieMaxPct": {
+  "tex": "59\\%",
+  "source": "r_main_add zheng / m_main genie (same channels), best SNR",
+  "value": 58.50402340892465
+ },
+ "NumZhengBlockMaxPct": {
+  "tex": "58\\%",
+  "source": "r_main_add zheng: largest share of data blocks decoded, at 16 dB",
+  "value": 57.125
+ },
+ "NumZhengBlockMaxSnr": {
+  "tex": "16",
+  "source": "r_main_add zheng: SNR of the largest decoded-block share",
+  "value": 16
+ },
+ "NumGenieCombHiMaxPct": {
+  "tex": "$+0.5\\%$",
+  "source": "genie-ofdm-comb relative to genie, max from 8 dB",
+  "value": 0.48658889221260593
+ },
+ "NumGenieCombFourPct": {
+  "tex": "$+4.2\\%$",
+  "source": "genie-ofdm-comb relative to genie, 4 dB"
+ },
+ "NumLolHiFramesAdd": {
+  "tex": "1200",
+  "source": "r_main_add frames at [12, 14, 16, 20] dB with track and ofdm-comb",
+  "value": 1200
+ },
+ "NumLolTrackHi": {
+  "tex": "24",
+  "source": "m_main track, frames with >= 3 block errors, SNR >= 12",
+  "value": 24
+ },
+ "NumLolCombHi": {
+  "tex": "17",
+  "source": "r_main_add ofdm-comb, frames with >= 3 block errors, SNR >= 12",
+  "value": 17
+ },
+ "NumLolBothHi": {
+  "tex": "13",
+  "source": "frames in which both lose lock, SNR >= 12",
+  "value": 13
+ },
+ "NumBurstCloseTrack": {
+  "tex": "17",
+  "source": "track lost-lock frames (SNR >= 12) holding a close pair (_close_pair)",
+  "value": 17
+ },
+ "NumCloseBasePct": {
+  "tex": "23\\%",
+  "source": "share of all frames (SNR >= 12) holding a close pair",
+  "value": 22.583333333333332
+ },
+ "NumAsaZeroTrackPct": {
+  "tex": "99\\%",
+  "source": "r_chan cluster 0.0 deg: track / genie",
+  "value": 99.02638045342854
+ },
+ "NumAsaZeroConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan cluster 0.0 deg: conv-da / genie",
+  "value": 66.22003801752518
+ },
+ "NumAsaZeroOverConvCi": {
+  "tex": "$+49.5\\%$\\,$[+45.7,+52.0]$",
+  "source": "r_chan cluster 0.0 deg: track vs conv-da, 100 paired frames"
+ },
+ "NumAsaZeroPtrackPct": {
+  "tex": "93\\%",
+  "source": "r_chan cluster 0.0 deg: ptrack4 / genie",
+  "value": 93.39329593397936
+ },
+ "NumAsaZeroOverPtrackCi": {
+  "tex": "$+6.0\\%$\\,$[+4.0,+7.2]$",
+  "source": "r_chan cluster 0.0 deg: track vs ptrack4, 100 paired frames"
+ },
+ "NumAsaZeroWinPct": {
+  "tex": "99\\%",
+  "source": "r_chan cluster 0.0 deg: track window / genie",
+  "value": 98.9614724836571
+ },
+ "NumAsaZeroWinGainCi": {
+  "tex": "$-0.1\\%$\\,$[-0.2,+0.0]$",
+  "source": "r_chan cluster 0.0 deg: window vs default track, 100 paired frames"
+ },
+ "NumAsaQuarterTrackPct": {
+  "tex": "95\\%",
+  "source": "r_chan cluster 0.25 deg: track / genie",
+  "value": 95.28009975523021
+ },
+ "NumAsaQuarterConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan cluster 0.25 deg: conv-da / genie",
+  "value": 65.88001662587173
+ },
+ "NumAsaQuarterOverConvCi": {
+  "tex": "$+44.6\\%$\\,$[+39.4,+48.9]$",
+  "source": "r_chan cluster 0.25 deg: track vs conv-da, 100 paired frames"
+ },
+ "NumAsaQuarterPtrackPct": {
+  "tex": "89\\%",
+  "source": "r_chan cluster 0.25 deg: ptrack4 / genie",
+  "value": 89.44257146815686
+ },
+ "NumAsaQuarterOverPtrackCi": {
+  "tex": "$+6.5\\%$\\,$[+3.2,+9.2]$",
+  "source": "r_chan cluster 0.25 deg: track vs ptrack4, 100 paired frames"
+ },
+ "NumAsaQuarterWinPct": {
+  "tex": "97\\%",
+  "source": "r_chan cluster 0.25 deg: track window / genie",
+  "value": 96.57322310996167
+ },
+ "NumAsaQuarterWinGainCi": {
+  "tex": "$+1.4\\%$\\,$[-1.2,+3.8]$",
+  "source": "r_chan cluster 0.25 deg: window vs default track, 100 paired frames"
+ },
+ "NumAsaHalfTrackPct": {
+  "tex": "88\\%",
+  "source": "r_chan cluster 0.5 deg: track / genie",
+  "value": 88.34245756084098
+ },
+ "NumAsaHalfConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan cluster 0.5 deg: conv-da / genie",
+  "value": 65.8324515802549
+ },
+ "NumAsaHalfOverConvCi": {
+  "tex": "$+34.2\\%$\\,$[+26.3,+40.7]$",
+  "source": "r_chan cluster 0.5 deg: track vs conv-da, 100 paired frames"
+ },
+ "NumAsaHalfPtrackPct": {
+  "tex": "84\\%",
+  "source": "r_chan cluster 0.5 deg: ptrack4 / genie",
+  "value": 83.7006026590606
+ },
+ "NumAsaHalfOverPtrackCi": {
+  "tex": "$+5.5\\%$\\,$[+0.9,+9.9]$",
+  "source": "r_chan cluster 0.5 deg: track vs ptrack4, 100 paired frames"
+ },
+ "NumAsaHalfWinPct": {
+  "tex": "92\\%",
+  "source": "r_chan cluster 0.5 deg: track window / genie",
+  "value": 92.40005520541015
+ },
+ "NumAsaHalfWinGainCi": {
+  "tex": "$+4.6\\%$\\,$[+1.0,+8.8]$",
+  "source": "r_chan cluster 0.5 deg: window vs default track, 100 paired frames"
+ },
+ "NumAsaOneTrackPct": {
+  "tex": "70\\%",
+  "source": "r_chan cluster 1.0 deg: track / genie",
+  "value": 70.3319502074689
+ },
+ "NumAsaOneConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan cluster 1.0 deg: conv-da / genie",
+  "value": 65.80912863070543
+ },
+ "NumAsaOneOverConvCi": {
+  "tex": "$+6.9\\%$\\,$[-2.3,+15.7]$",
+  "source": "r_chan cluster 1.0 deg: track vs conv-da, 100 paired frames"
+ },
+ "NumAsaOnePtrackPct": {
+  "tex": "72\\%",
+  "source": "r_chan cluster 1.0 deg: ptrack4 / genie",
+  "value": 71.81189488243433
+ },
+ "NumAsaOneOverPtrackCi": {
+  "tex": "$-2.1\\%$\\,$[-7.4,+2.8]$",
+  "source": "r_chan cluster 1.0 deg: track vs ptrack4, 100 paired frames"
+ },
+ "NumAsaOneWinPct": {
+  "tex": "80\\%",
+  "source": "r_chan cluster 1.0 deg: track window / genie",
+  "value": 80.40110650069157
+ },
+ "NumAsaOneWinGainCi": {
+  "tex": "$+14.3\\%$\\,$[+7.9,+21.4]$",
+  "source": "r_chan cluster 1.0 deg: window vs default track, 100 paired frames"
+ },
+ "NumAsaTwoTrackPct": {
+  "tex": "40\\%",
+  "source": "r_chan cluster 2.0 deg: track / genie",
+  "value": 40.08580918988745
+ },
+ "NumAsaTwoConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan cluster 2.0 deg: conv-da / genie",
+  "value": 65.93467429415023
+ },
+ "NumAsaTwoOverConvCi": {
+  "tex": "$-39.2\\%$\\,$[-47.5,-31.0]$",
+  "source": "r_chan cluster 2.0 deg: track vs conv-da, 100 paired frames"
+ },
+ "NumAsaTwoPtrackPct": {
+  "tex": "45\\%",
+  "source": "r_chan cluster 2.0 deg: ptrack4 / genie",
+  "value": 45.27126776157962
+ },
+ "NumAsaTwoOverPtrackCi": {
+  "tex": "$-11.5\\%$\\,$[-19.4,-3.9]$",
+  "source": "r_chan cluster 2.0 deg: track vs ptrack4, 100 paired frames"
+ },
+ "NumAsaTwoWinPct": {
+  "tex": "55\\%",
+  "source": "r_chan cluster 2.0 deg: track window / genie",
+  "value": 54.87636095220522
+ },
+ "NumAsaTwoWinGainCi": {
+  "tex": "$+36.9\\%$\\,$[+26.5,+49.4]$",
+  "source": "r_chan cluster 2.0 deg: window vs default track, 100 paired frames"
+ },
+ "NumAsaFiveTrackPct": {
+  "tex": "14\\%",
+  "source": "r_chan cluster 5.0 deg: track / genie",
+  "value": 13.57628052138792
+ },
+ "NumAsaFiveConvPct": {
+  "tex": "65\\%",
+  "source": "r_chan cluster 5.0 deg: conv-da / genie",
+  "value": 65.47181935010097
+ },
+ "NumAsaFiveOverConvCi": {
+  "tex": "$-79.3\\%$\\,$[-83.0,-75.3]$",
+  "source": "r_chan cluster 5.0 deg: track vs conv-da, 100 paired frames"
+ },
+ "NumAsaFivePtrackPct": {
+  "tex": "15\\%",
+  "source": "r_chan cluster 5.0 deg: ptrack4 / genie",
+  "value": 15.127593170552599
+ },
+ "NumAsaFiveOverPtrackCi": {
+  "tex": "$-10.3\\%$\\,$[-20.5,+1.4]$",
+  "source": "r_chan cluster 5.0 deg: track vs ptrack4, 100 paired frames"
+ },
+ "NumAsaFiveWinPct": {
+  "tex": "17\\%",
+  "source": "r_chan cluster 5.0 deg: track window / genie",
+  "value": 16.91756930420415
+ },
+ "NumAsaFiveWinGainCi": {
+  "tex": "$+24.6\\%$\\,$[+10.2,+41.1]$",
+  "source": "r_chan cluster 5.0 deg: window vs default track, 100 paired frames"
+ },
+ "NumCdlATrackPct": {
+  "tex": "7\\%",
+  "source": "r_chan CDL-A: track / genie",
+  "value": 6.679476621831824
+ },
+ "NumCdlAConvPct": {
+  "tex": "64\\%",
+  "source": "r_chan CDL-A: conv-da / genie",
+  "value": 64.3974746088389
+ },
+ "NumCdlAOverConvCi": {
+  "tex": "$-89.6\\%$\\,$[-91.7,-87.1]$",
+  "source": "r_chan CDL-A: track vs conv-da, 100 paired frames"
+ },
+ "NumCdlAPtrackPct": {
+  "tex": "8\\%",
+  "source": "r_chan CDL-A: ptrack4 / genie",
+  "value": 8.074846738036417
+ },
+ "NumCdlAOverPtrackCi": {
+  "tex": "$-17.3\\%$\\,$[-30.0,-3.5]$",
+  "source": "r_chan CDL-A: track vs ptrack4, 100 paired frames"
+ },
+ "NumCdlAWinPct": {
+  "tex": "7\\%",
+  "source": "r_chan CDL-A: track window / genie",
+  "value": 6.999725500960746
+ },
+ "NumCdlAWinGainCi": {
+  "tex": "$+4.8\\%$\\,$[-5.6,+17.7]$",
+  "source": "r_chan CDL-A: window vs default track, 100 paired frames"
+ },
+ "NumCdlBTrackPct": {
+  "tex": "5\\%",
+  "source": "r_chan CDL-B: track / genie",
+  "value": 5.219178082191781
+ },
+ "NumCdlBConvPct": {
+  "tex": "65\\%",
+  "source": "r_chan CDL-B: conv-da / genie",
+  "value": 64.60273972602742
+ },
+ "NumCdlBOverConvCi": {
+  "tex": "$-91.9\\%$\\,$[-92.9,-90.8]$",
+  "source": "r_chan CDL-B: track vs conv-da, 100 paired frames"
+ },
+ "NumCdlBPtrackPct": {
+  "tex": "6\\%",
+  "source": "r_chan CDL-B: ptrack4 / genie",
+  "value": 5.506849315068495
+ },
+ "NumCdlBOverPtrackCi": {
+  "tex": "$-5.2\\%$\\,$[-17.0,+8.3]$",
+  "source": "r_chan CDL-B: track vs ptrack4, 100 paired frames"
+ },
+ "NumCdlBWinPct": {
+  "tex": "5\\%",
+  "source": "r_chan CDL-B: track window / genie",
+  "value": 5.347031963470319
+ },
+ "NumCdlBWinGainCi": {
+  "tex": "$+2.4\\%$\\,$[-8.9,+16.2]$",
+  "source": "r_chan CDL-B: window vs default track, 100 paired frames"
+ },
+ "NumCdlCTrackPct": {
+  "tex": "4\\%",
+  "source": "r_chan CDL-C: track / genie",
+  "value": 4.311448427212876
+ },
+ "NumCdlCConvPct": {
+  "tex": "65\\%",
+  "source": "r_chan CDL-C: conv-da / genie",
+  "value": 64.8500365764448
+ },
+ "NumCdlCOverConvCi": {
+  "tex": "$-93.4\\%$\\,$[-93.8,-92.7]$",
+  "source": "r_chan CDL-C: track vs conv-da, 100 paired frames"
+ },
+ "NumCdlCPtrackPct": {
+  "tex": "5\\%",
+  "source": "r_chan CDL-C: ptrack4 / genie",
+  "value": 4.992684711046087
+ },
+ "NumCdlCOverPtrackCi": {
+  "tex": "$-13.6\\%$\\,$[-22.3,-3.9]$",
+  "source": "r_chan CDL-C: track vs ptrack4, 100 paired frames"
+ },
+ "NumCdlCWinPct": {
+  "tex": "5\\%",
+  "source": "r_chan CDL-C: track window / genie",
+  "value": 4.631492318946599
+ },
+ "NumCdlCWinGainCi": {
+  "tex": "$+7.4\\%$\\,$[-2.9,+20.3]$",
+  "source": "r_chan CDL-C: window vs default track, 100 paired frames"
+ },
+ "NumCdlDTrackPct": {
+  "tex": "96\\%",
+  "source": "r_chan CDL-D: track / genie",
+  "value": 95.78082191780823
+ },
+ "NumCdlDConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan CDL-D: conv-da / genie",
+  "value": 65.75342465753427
+ },
+ "NumCdlDOverConvCi": {
+  "tex": "$+45.7\\%$\\,$[+40.1,+50.0]$",
+  "source": "r_chan CDL-D: track vs conv-da, 100 paired frames"
+ },
+ "NumCdlDPtrackPct": {
+  "tex": "90\\%",
+  "source": "r_chan CDL-D: ptrack4 / genie",
+  "value": 90.3059360730594
+ },
+ "NumCdlDOverPtrackCi": {
+  "tex": "$+6.1\\%$\\,$[+4.0,+7.8]$",
+  "source": "r_chan CDL-D: track vs ptrack4, 100 paired frames"
+ },
+ "NumCdlDWinPct": {
+  "tex": "97\\%",
+  "source": "r_chan CDL-D: track window / genie",
+  "value": 96.99543378995435
+ },
+ "NumCdlDWinGainCi": {
+  "tex": "$+1.3\\%$\\,$[-1.6,+4.5]$",
+  "source": "r_chan CDL-D: window vs default track, 100 paired frames"
+ },
+ "NumCdlETrackPct": {
+  "tex": "100\\%",
+  "source": "r_chan CDL-E: track / genie",
+  "value": 99.87214611872146
+ },
+ "NumCdlEConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan CDL-E: conv-da / genie",
+  "value": 65.75342465753427
+ },
+ "NumCdlEOverConvCi": {
+  "tex": "$+51.9\\%$\\,$[+51.6,+52.1]$",
+  "source": "r_chan CDL-E: track vs conv-da, 100 paired frames"
+ },
+ "NumCdlEPtrackPct": {
+  "tex": "91\\%",
+  "source": "r_chan CDL-E: ptrack4 / genie",
+  "value": 91.19634703196351
+ },
+ "NumCdlEOverPtrackCi": {
+  "tex": "$+9.5\\%$\\,$[+7.3,+12.7]$",
+  "source": "r_chan CDL-E: track vs ptrack4, 100 paired frames"
+ },
+ "NumCdlEWinPct": {
+  "tex": "100\\%",
+  "source": "r_chan CDL-E: track window / genie",
+  "value": 99.87214611872146
+ },
+ "NumCdlEWinGainCi": {
+  "tex": "$+0.0\\%$\\,$[+0.0,+0.0]$",
+  "source": "r_chan CDL-E: window vs default track, 100 paired frames"
+ },
+ "NumHstFiftyTrackPct": {
+  "tex": "99\\%",
+  "source": "r_chan HST 50.0 m: track / genie",
+  "value": 98.65667550031985
+ },
+ "NumHstFiftyConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan HST 50.0 m: conv-da / genie",
+  "value": 65.79548569862014
+ },
+ "NumHstFiftyOverConvCi": {
+  "tex": "$+49.9\\%$\\,$[+47.3,+51.7]$",
+  "source": "r_chan HST 50.0 m: track vs conv-da, 100 paired frames"
+ },
+ "NumHstFiftyPtrackPct": {
+  "tex": "93\\%",
+  "source": "r_chan HST 50.0 m: ptrack4 / genie",
+  "value": 92.76249657315181
+ },
+ "NumHstFiftyOverPtrackCi": {
+  "tex": "$+6.4\\%$\\,$[+4.6,+7.4]$",
+  "source": "r_chan HST 50.0 m: track vs ptrack4, 100 paired frames"
+ },
+ "NumHstFiftyWinPct": {
+  "tex": "99\\%",
+  "source": "r_chan HST 50.0 m: track window / genie",
+  "value": 98.91254683359227
+ },
+ "NumHstFiftyWinGainCi": {
+  "tex": "$+0.3\\%$\\,$[-0.5,+0.9]$",
+  "source": "r_chan HST 50.0 m: window vs default track, 100 paired frames"
+ },
+ "NumHstFiftyRatePct": {
+  "tex": "99\\%",
+  "source": "r_chan HST 50.0 m: track rate / genie",
+  "value": 99.16841816686465
+ },
+ "NumHstFiftyRateGainCi": {
+  "tex": "$+0.5\\%$\\,$[+0.1,+1.0]$",
+  "source": "r_chan HST 50.0 m: rate vs default track, 100 paired frames"
+ },
+ "NumHstTenTrackPct": {
+  "tex": "95\\%",
+  "source": "r_chan HST 10.0 m: track / genie",
+  "value": 95.06500640908259
+ },
+ "NumHstTenConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan HST 10.0 m: conv-da / genie",
+  "value": 65.6747848379418
+ },
+ "NumHstTenOverConvCi": {
+  "tex": "$+44.8\\%$\\,$[+39.8,+49.1]$",
+  "source": "r_chan HST 10.0 m: track vs conv-da, 100 paired frames"
+ },
+ "NumHstTenPtrackPct": {
+  "tex": "90\\%",
+  "source": "r_chan HST 10.0 m: ptrack4 / genie",
+  "value": 89.85075993407804
+ },
+ "NumHstTenOverPtrackCi": {
+  "tex": "$+5.8\\%$\\,$[+2.9,+8.2]$",
+  "source": "r_chan HST 10.0 m: track vs ptrack4, 100 paired frames"
+ },
+ "NumHstTenWinPct": {
+  "tex": "96\\%",
+  "source": "r_chan HST 10.0 m: track window / genie",
+  "value": 96.15455044863579
+ },
+ "NumHstTenWinGainCi": {
+  "tex": "$+1.1\\%$\\,$[-1.1,+3.4]$",
+  "source": "r_chan HST 10.0 m: window vs default track, 100 paired frames"
+ },
+ "NumHstTenRatePct": {
+  "tex": "97\\%",
+  "source": "r_chan HST 10.0 m: track rate / genie",
+  "value": 97.24409448818896
+ },
+ "NumHstTenRateGainCi": {
+  "tex": "$+2.3\\%$\\,$[+0.1,+4.9]$",
+  "source": "r_chan HST 10.0 m: rate vs default track, 100 paired frames"
+ },
+ "NumHstTwoTrackPct": {
+  "tex": "99\\%",
+  "source": "r_chan HST 2.0 m: track / genie",
+  "value": 98.7198244330651
+ },
+ "NumHstTwoConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan HST 2.0 m: conv-da / genie",
+  "value": 65.67300658376008
+ },
+ "NumHstTwoOverConvCi": {
+  "tex": "$+50.3\\%$\\,$[+48.0,+52.0]$",
+  "source": "r_chan HST 2.0 m: track vs conv-da, 100 paired frames"
+ },
+ "NumHstTwoPtrackPct": {
+  "tex": "92\\%",
+  "source": "r_chan HST 2.0 m: ptrack4 / genie",
+  "value": 91.65599853694222
+ },
+ "NumHstTwoOverPtrackCi": {
+  "tex": "$+7.7\\%$\\,$[+7.0,+8.5]$",
+  "source": "r_chan HST 2.0 m: track vs ptrack4, 100 paired frames"
+ },
+ "NumHstTwoWinPct": {
+  "tex": "99\\%",
+  "source": "r_chan HST 2.0 m: track window / genie",
+  "value": 98.7198244330651
+ },
+ "NumHstTwoWinGainCi": {
+  "tex": "$+0.0\\%$\\,$[-1.6,+1.4]$",
+  "source": "r_chan HST 2.0 m: window vs default track, 100 paired frames"
+ },
+ "NumHstTwoRatePct": {
+  "tex": "100\\%",
+  "source": "r_chan HST 2.0 m: track rate / genie",
+  "value": 99.74396488661301
+ },
+ "NumHstTwoRateGainCi": {
+  "tex": "$+1.0\\%$\\,$[-0.1,+2.6]$",
+  "source": "r_chan HST 2.0 m: rate vs default track, 100 paired frames"
+ },
+ "NumDieQuarterTrackPct": {
+  "tex": "88\\%",
+  "source": "r_chan deaths 0.25: track / genie",
+  "value": 88.32473276815334
+ },
+ "NumDieQuarterConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan deaths 0.25: conv-da / genie",
+  "value": 65.76667895318839
+ },
+ "NumDieQuarterOverConvCi": {
+  "tex": "$+34.3\\%$\\,$[+27.6,+40.5]$",
+  "source": "r_chan deaths 0.25: track vs conv-da, 100 paired frames"
+ },
+ "NumDieQuarterPtrackPct": {
+  "tex": "87\\%",
+  "source": "r_chan deaths 0.25: ptrack4 / genie",
+  "value": 86.70291190563952
+ },
+ "NumDieQuarterOverPtrackCi": {
+  "tex": "$+1.9\\%$\\,$[-2.2,+5.3]$",
+  "source": "r_chan deaths 0.25: track vs ptrack4, 100 paired frames"
+ },
+ "NumDieQuarterWinPct": {
+  "tex": "92\\%",
+  "source": "r_chan deaths 0.25: track window / genie",
+  "value": 92.32399557685221
+ },
+ "NumDieQuarterWinGainCi": {
+  "tex": "$+4.5\\%$\\,$[+1.7,+7.8]$",
+  "source": "r_chan deaths 0.25: window vs default track, 100 paired frames"
+ },
+ "NumDieQuarterFastPct": {
+  "tex": "91\\%",
+  "source": "r_chan deaths 0.25: track fast / genie",
+  "value": 91.2919277552525
+ },
+ "NumDieQuarterFastGainCi": {
+  "tex": "$+3.4\\%$\\,$[+1.3,+5.8]$",
+  "source": "r_chan deaths 0.25: fast vs default track, 100 paired frames"
+ },
+ "NumDieHalfTrackPct": {
+  "tex": "78\\%",
+  "source": "r_chan deaths 0.5: track / genie",
+  "value": 77.55673587638823
+ },
+ "NumDieHalfConvPct": {
+  "tex": "66\\%",
+  "source": "r_chan deaths 0.5: conv-da / genie",
+  "value": 66.14196040560118
+ },
+ "NumDieHalfOverConvCi": {
+  "tex": "$+17.3\\%$\\,$[+9.4,+24.8]$",
+  "source": "r_chan deaths 0.5: track vs conv-da, 100 paired frames"
+ },
+ "NumDieHalfPtrackPct": {
+  "tex": "77\\%",
+  "source": "r_chan deaths 0.5: ptrack4 / genie",
+  "value": 76.64896185417672
+ },
+ "NumDieHalfOverPtrackCi": {
+  "tex": "$+1.2\\%$\\,$[-3.3,+5.2]$",
+  "source": "r_chan deaths 0.5: track vs ptrack4, 100 paired frames"
+ },
+ "NumDieHalfWinPct": {
+  "tex": "83\\%",
+  "source": "r_chan deaths 0.5: track window / genie",
+  "value": 83.16755190729116
+ },
+ "NumDieHalfWinGainCi": {
+  "tex": "$+7.2\\%$\\,$[+4.3,+10.6]$",
+  "source": "r_chan deaths 0.5: window vs default track, 100 paired frames"
+ },
+ "NumDieHalfFastPct": {
+  "tex": "81\\%",
+  "source": "r_chan deaths 0.5: track fast / genie",
+  "value": 80.66634476098501
+ },
+ "NumDieHalfFastGainCi": {
+  "tex": "$+4.0\\%$\\,$[+1.9,+6.3]$",
+  "source": "r_chan deaths 0.5: fast vs default track, 100 paired frames"
+ },
+ "NumAsaCross": {
+  "tex": "2",
+  "source": "r_chan smallest ASA with conv-da > track"
+ },
+ "NumAsaCrossWin": {
+  "tex": "2",
+  "source": "r_chan smallest ASA with conv-da > track-window"
+ },
+ "NumChanTrials": {
+  "tex": "100",
+  "source": "r_chan frames per point",
+  "value": 100
+ },
+ "NumCdlNlosTrackMaxPct": {
+  "tex": "7\\%",
+  "source": "r_chan CDL-A..C: max track / genie",
+  "value": 6.679476621831824
+ },
+ "NumCdlNlosConvMinPct": {
+  "tex": "64\\%",
+  "source": "r_chan CDL-A..C: min conv-da / genie",
+  "value": 64.3974746088389
+ },
+ "NumHstMinTrackPct": {
+  "tex": "95\\%",
+  "source": "r_chan HST: min track / genie over D_min",
+  "value": 95.06500640908259
+ },
+ "NumHstDriftMed": {
+  "tex": "0.02",
+  "source": "r_chan HST: largest (over D_min) median over frames of the largest Doppler change in a frame",
+  "value": 0.019526472297005215
+ },
+ "NumQamTrials": {
+  "tex": "150",
+  "source": "r_qam frames per SNR",
+  "value": 150
+ },
+ "NumQamOverSpTwelveCi": {
+  "tex": "$+119.3\\%$\\,$[+71.7,+200.3]$",
+  "source": "r_qam track vs sp-track, paired, 150 frames, 12 dB"
+ },
+ "NumQamOverSpSixteenCi": {
+  "tex": "$+71.8\\%$\\,$[+54.2,+94.2]$",
+  "source": "r_qam track vs sp-track, paired, 150 frames, 16 dB"
+ },
+ "NumQamOverSpTwentyCi": {
+  "tex": "$+34.2\\%$\\,$[+25.0,+45.3]$",
+  "source": "r_qam track vs sp-track, paired, 150 frames, 20 dB"
+ },
+ "NumQamOverSpfTwelveCi": {
+  "tex": "$-3.7\\%$\\,$[-14.4,+7.2]$",
+  "source": "r_qam track vs spf-track, paired, 150 frames, 12 dB"
+ },
+ "NumQamOverSpfSixteenCi": {
+  "tex": "$+2.9\\%$\\,$[-0.1,+6.0]$",
+  "source": "r_qam track vs spf-track, paired, 150 frames, 16 dB"
+ },
+ "NumQamOverSpfTwentyCi": {
+  "tex": "$+4.1\\%$\\,$[+1.9,+6.0]$",
+  "source": "r_qam track vs spf-track, paired, 150 frames, 20 dB"
+ },
+ "NumQamOverConvTwelveCi": {
+  "tex": "$-6.7\\%$\\,$[-19.8,+4.7]$",
+  "source": "r_qam track vs conv-da, paired, 150 frames, 12 dB"
+ },
+ "NumQamOverConvSixteenCi": {
+  "tex": "$+33.3\\%$\\,$[+27.1,+38.9]$",
+  "source": "r_qam track vs conv-da, paired, 150 frames, 16 dB"
+ },
+ "NumQamOverConvTwentyCi": {
+  "tex": "$+46.7\\%$\\,$[+43.0,+49.5]$",
+  "source": "r_qam track vs conv-da, paired, 150 frames, 20 dB"
+ },
+ "NumQamOverPtrackTwelveCi": {
+  "tex": "$-12.5\\%$\\,$[-21.6,-4.6]$",
+  "source": "r_qam track vs ptrack4, paired, 150 frames, 12 dB"
+ },
+ "NumQamOverPtrackSixteenCi": {
+  "tex": "$+2.9\\%$\\,$[-0.6,+6.0]$",
+  "source": "r_qam track vs ptrack4, paired, 150 frames, 16 dB"
+ },
+ "NumQamOverPtrackTwentyCi": {
+  "tex": "$+6.1\\%$\\,$[+4.0,+7.9]$",
+  "source": "r_qam track vs ptrack4, paired, 150 frames, 20 dB"
+ },
+ "NumQamGenieRatioMin": {
+  "tex": "90\\%",
+  "source": "r_qam track/genie min over [16, 18, 20, 24]",
+  "value": 89.99867296062486
+ },
+ "NumQamGenieRatioMax": {
+  "tex": "97\\%",
+  "source": "r_qam track/genie max over [16, 18, 20, 24]",
+  "value": 97.43394236953115
+ },
+ "NumQamGainConvPct": {
+  "tex": "41\\%",
+  "source": "r_qam mean gain over conv-da, [16, 18, 20, 24]",
+  "value": 41.388581077764655
+ },
+ "NumQamTrackBeatsConvFrom": {
+  "tex": "14",
+  "source": "r_qam smallest SNR with track > conv-da"
+ },
+ "NumQamConvBetterAt": {
+  "tex": "8, 10, 12",
+  "source": "r_qam SNRs with conv-da > track"
+ },
+ "NumQamOverSpMin": {
+  "tex": "$+17.1\\%$",
+  "source": "r_qam track vs sp-track, min over [8, 10, 12, 14, 16, 18, 20, 24]",
+  "value": 17.179066094345163
+ },
+ "NumQamOverSpMax": {
+  "tex": "$+291.9\\%$",
+  "source": "r_qam track vs sp-track, max over [8, 10, 12, 14, 16, 18, 20, 24]"
+ },
+ "NumQamOverSpfMin": {
+  "tex": "$-3.7\\%$",
+  "source": "r_qam track vs spf-track, min over [8, 10, 12, 14, 16, 18, 20, 24]",
+  "value": -3.720602570508791
+ },
+ "NumQamOverSpfMax": {
+  "tex": "$+11.6\\%$",
+  "source": "r_qam track vs spf-track, max over [8, 10, 12, 14, 16, 18, 20, 24]"
+ },
+ "NumQamTopSnr": {
+  "tex": "24",
+  "source": "r_qam highest SNR",
+  "value": 24
+ },
+ "NumQamConvCeilGainPct": {
+  "tex": "50\\%",
+  "source": "r_qam genie / genie-conv - 1, 24 dB",
+  "value": 50.06978527607362
+ },
+ "NumQamPilotDataPct": {
+  "tex": "4.3\\%",
+  "source": "payload of the pilot block (652 bits) over 15 data blocks (1002 bits)",
+  "value": 4.337990685296075
+ },
+ "NumQamOverSpfHiMin": {
+  "tex": "$+2.9\\%$",
+  "source": "r_qam track vs spf-track, min over [16, 18, 20, 24]",
+  "value": 2.885217621217917
+ },
+ "NumQamOverSpfHiMax": {
+  "tex": "$+4.7\\%$",
+  "source": "r_qam track vs spf-track, max over [16, 18, 20, 24]",
+  "value": 4.6502069752121455
+ },
+ "NumNmseFrames": {
+  "tex": "100",
+  "source": "r_nmse frames per SNR",
+  "value": 100
+ },
+ "NumNmseFloorDevDb": {
+  "tex": "1.3",
+  "source": "r_nmse: max |median NMSE - NumCircMisDb| over fractional data-aided estimators, >= 12 dB",
+  "value": 1.2609930479077782
+ },
+ "NumNmseConvFour": {
+  "tex": "\\ensuremath{-11.7}",
+  "source": "r_nmse conv 4 dB",
+  "value": -11.727747355290001
+ },
+ "NumNmseMedConvFour": {
+  "tex": "\\ensuremath{-13.6}",
+  "source": "r_nmse conv 4 dB, median over blocks",
+  "value": -13.568054963722327
+ },
+ "NumNmseConvDaFour": {
+  "tex": "\\ensuremath{-9.7}",
+  "source": "r_nmse conv-da 4 dB",
+  "value": -9.74744446027306
+ },
+ "NumNmseMedConvDaFour": {
+  "tex": "\\ensuremath{-12.2}",
+  "source": "r_nmse conv-da 4 dB, median over blocks",
+  "value": -12.214091821596009
+ },
+ "NumNmseSpFour": {
+  "tex": "\\ensuremath{-2.5}",
+  "source": "r_nmse sp 4 dB",
+  "value": -2.51895958008461
+ },
+ "NumNmseMedSpFour": {
+  "tex": "\\ensuremath{-4.5}",
+  "source": "r_nmse sp 4 dB, median over blocks",
+  "value": -4.5362203676556865
+ },
+ "NumNmseZhengFour": {
+  "tex": "\\ensuremath{-5.4}",
+  "source": "r_nmse zheng 4 dB",
+  "value": -5.417759697565866
+ },
+ "NumNmseMedZhengFour": {
+  "tex": "\\ensuremath{-5.6}",
+  "source": "r_nmse zheng 4 dB, median over blocks",
+  "value": -5.55659841652317
+ },
+ "NumNmseSpTrackFour": {
+  "tex": "\\ensuremath{-5.9}",
+  "source": "r_nmse sp-track 4 dB",
+  "value": -5.888328375375478
+ },
+ "NumNmseMedSpTrackFour": {
+  "tex": "\\ensuremath{-9.1}",
+  "source": "r_nmse sp-track 4 dB, median over blocks",
+  "value": -9.111437890644973
+ },
+ "NumNmseTrackFour": {
+  "tex": "\\ensuremath{0.1}",
+  "source": "r_nmse track 4 dB",
+  "value": 0.1462745701842973
+ },
+ "NumNmseMedTrackFour": {
+  "tex": "\\ensuremath{-12.6}",
+  "source": "r_nmse track 4 dB, median over blocks",
+  "value": -12.597116276800321
+ },
+ "NumNmsePtrackFour": {
+  "tex": "\\ensuremath{-6.2}",
+  "source": "r_nmse ptrack4 4 dB",
+  "value": -6.168312947223704
+ },
+ "NumNmseMedPtrackFour": {
+  "tex": "\\ensuremath{-14.7}",
+  "source": "r_nmse ptrack4 4 dB, median over blocks",
+  "value": -14.719552876032589
+ },
+ "NumNmseSpfFour": {
+  "tex": "\\ensuremath{-1.3}",
+  "source": "r_nmse spf-track 4 dB",
+  "value": -1.282929123973514
+ },
+ "NumNmseMedSpfFour": {
+  "tex": "\\ensuremath{-14.4}",
+  "source": "r_nmse spf-track 4 dB, median over blocks",
+  "value": -14.37865719275186
+ },
+ "NumNmseCombFour": {
+  "tex": "\\ensuremath{0.3}",
+  "source": "r_nmse ofdm-comb 4 dB",
+  "value": 0.2572982352791501
+ },
+ "NumNmseMedCombFour": {
+  "tex": "\\ensuremath{-10.5}",
+  "source": "r_nmse ofdm-comb 4 dB, median over blocks",
+  "value": -10.472489133878717
+ },
+ "NumNmseConvTwelve": {
+  "tex": "\\ensuremath{-17.3}",
+  "source": "r_nmse conv 12 dB",
+  "value": -17.330564399015675
+ },
+ "NumNmseMedConvTwelve": {
+  "tex": "\\ensuremath{-18.0}",
+  "source": "r_nmse conv 12 dB, median over blocks",
+  "value": -17.984742814562075
+ },
+ "NumNmseConvDaTwelve": {
+  "tex": "\\ensuremath{-19.3}",
+  "source": "r_nmse conv-da 12 dB",
+  "value": -19.34680783444485
+ },
+ "NumNmseMedConvDaTwelve": {
+  "tex": "\\ensuremath{-20.0}",
+  "source": "r_nmse conv-da 12 dB, median over blocks",
+  "value": -20.048909314481755
+ },
+ "NumNmseSpTwelve": {
+  "tex": "\\ensuremath{-16.8}",
+  "source": "r_nmse sp 12 dB",
+  "value": -16.834938791599214
+ },
+ "NumNmseMedSpTwelve": {
+  "tex": "\\ensuremath{-20.0}",
+  "source": "r_nmse sp 12 dB, median over blocks",
+  "value": -19.96280666577733
+ },
+ "NumNmseZhengTwelve": {
+  "tex": "\\ensuremath{-7.4}",
+  "source": "r_nmse zheng 12 dB",
+  "value": -7.430640105847348
+ },
+ "NumNmseMedZhengTwelve": {
+  "tex": "\\ensuremath{-7.6}",
+  "source": "r_nmse zheng 12 dB, median over blocks",
+  "value": -7.635781447785661
+ },
+ "NumNmseSpTrackTwelve": {
+  "tex": "\\ensuremath{-18.1}",
+  "source": "r_nmse sp-track 12 dB",
+  "value": -18.126097607427266
+ },
+ "NumNmseMedSpTrackTwelve": {
+  "tex": "\\ensuremath{-20.6}",
+  "source": "r_nmse sp-track 12 dB, median over blocks",
+  "value": -20.57675197300457
+ },
+ "NumNmseTrackTwelve": {
+  "tex": "\\ensuremath{-12.5}",
+  "source": "r_nmse track 12 dB",
+  "value": -12.48241127462576
+ },
+ "NumNmseMedTrackTwelve": {
+  "tex": "\\ensuremath{-20.6}",
+  "source": "r_nmse track 12 dB, median over blocks",
+  "value": -20.570642736777426
+ },
+ "NumNmsePtrackTwelve": {
+  "tex": "\\ensuremath{-19.8}",
+  "source": "r_nmse ptrack4 12 dB",
+  "value": -19.796067548018144
+ },
+ "NumNmseMedPtrackTwelve": {
+  "tex": "\\ensuremath{-20.6}",
+  "source": "r_nmse ptrack4 12 dB, median over blocks",
+  "value": -20.557442862296185
+ },
+ "NumNmseSpfTwelve": {
+  "tex": "\\ensuremath{-17.5}",
+  "source": "r_nmse spf-track 12 dB",
+  "value": -17.51420399497266
+ },
+ "NumNmseMedSpfTwelve": {
+  "tex": "\\ensuremath{-20.5}",
+  "source": "r_nmse spf-track 12 dB, median over blocks",
+  "value": -20.537175162505577
+ },
+ "NumNmseCombTwelve": {
+  "tex": "\\ensuremath{-19.0}",
+  "source": "r_nmse ofdm-comb 12 dB",
+  "value": -18.959312697782874
+ },
+ "NumNmseMedCombTwelve": {
+  "tex": "\\ensuremath{-20.6}",
+  "source": "r_nmse ofdm-comb 12 dB, median over blocks",
+  "value": -20.624605228510724
+ },
+ "NumNmseTrackLockTwelve": {
+  "tex": "\\ensuremath{-20.3}",
+  "source": "r_nmse track 12 dB, frames with < 3 block errors",
+  "value": -20.33541196970939
+ },
+ "NumNmseLolTwelve": {
+  "tex": "4",
+  "source": "r_nmse track 12 dB, frames with >= 3 block errors",
+  "value": 4
+ },
+ "NumNmseConvTwenty": {
+  "tex": "\\ensuremath{-19.3}",
+  "source": "r_nmse conv 20 dB",
+  "value": -19.316757870398323
+ },
+ "NumNmseMedConvTwenty": {
+  "tex": "\\ensuremath{-20.3}",
+  "source": "r_nmse conv 20 dB, median over blocks",
+  "value": -20.27341622125748
+ },
+ "NumNmseConvDaTwenty": {
+  "tex": "\\ensuremath{-20.6}",
+  "source": "r_nmse conv-da 20 dB",
+  "value": -20.5860828332189
+ },
+ "NumNmseMedConvDaTwenty": {
+  "tex": "\\ensuremath{-21.5}",
+  "source": "r_nmse conv-da 20 dB, median over blocks",
+  "value": -21.500904492722988
+ },
+ "NumNmseSpTwenty": {
+  "tex": "\\ensuremath{-20.2}",
+  "source": "r_nmse sp 20 dB",
+  "value": -20.212251878250903
+ },
+ "NumNmseMedSpTwenty": {
+  "tex": "\\ensuremath{-21.4}",
+  "source": "r_nmse sp 20 dB, median over blocks",
+  "value": -21.350425531615024
+ },
+ "NumNmseZhengTwenty": {
+  "tex": "\\ensuremath{-7.4}",
+  "source": "r_nmse zheng 20 dB",
+  "value": -7.355279251754293
+ },
+ "NumNmseMedZhengTwenty": {
+  "tex": "\\ensuremath{-11.8}",
+  "source": "r_nmse zheng 20 dB, median over blocks",
+  "value": -11.759107004346488
+ },
+ "NumNmseSpTrackTwenty": {
+  "tex": "\\ensuremath{-20.5}",
+  "source": "r_nmse sp-track 20 dB",
+  "value": -20.53809093123558
+ },
+ "NumNmseMedSpTrackTwenty": {
+  "tex": "\\ensuremath{-21.9}",
+  "source": "r_nmse sp-track 20 dB, median over blocks",
+  "value": -21.873422617026343
+ },
+ "NumNmseTrackTwenty": {
+  "tex": "\\ensuremath{-18.8}",
+  "source": "r_nmse track 20 dB",
+  "value": -18.8159883743174
+ },
+ "NumNmseMedTrackTwenty": {
+  "tex": "\\ensuremath{-21.6}",
+  "source": "r_nmse track 20 dB, median over blocks",
+  "value": -21.63978079262581
+ },
+ "NumNmsePtrackTwenty": {
+  "tex": "\\ensuremath{-18.3}",
+  "source": "r_nmse ptrack4 20 dB",
+  "value": -18.32222132062891
+ },
+ "NumNmseMedPtrackTwenty": {
+  "tex": "\\ensuremath{-21.4}",
+  "source": "r_nmse ptrack4 20 dB, median over blocks",
+  "value": -21.41322319238123
+ },
+ "NumNmseSpfTwenty": {
+  "tex": "\\ensuremath{-20.4}",
+  "source": "r_nmse spf-track 20 dB",
+  "value": -20.38390266739727
+ },
+ "NumNmseMedSpfTwenty": {
+  "tex": "\\ensuremath{-21.7}",
+  "source": "r_nmse spf-track 20 dB, median over blocks",
+  "value": -21.68546084124703
+ },
+ "NumNmseCombTwenty": {
+  "tex": "\\ensuremath{-16.1}",
+  "source": "r_nmse ofdm-comb 20 dB",
+  "value": -16.102533996587905
+ },
+ "NumNmseMedCombTwenty": {
+  "tex": "\\ensuremath{-21.6}",
+  "source": "r_nmse ofdm-comb 20 dB, median over blocks",
+  "value": -21.565623888387183
+ },
+ "NumNmseTrackLockTwenty": {
+  "tex": "\\ensuremath{-20.8}",
+  "source": "r_nmse track 20 dB, frames with < 3 block errors",
+  "value": -20.76610711845513
+ },
+ "NumNmseLolTwenty": {
+  "tex": "2",
+  "source": "r_nmse track 20 dB, frames with >= 3 block errors",
+  "value": 2
+ },
+ "NumLatFrames": {
+  "tex": "200",
+  "source": "r_lat frames per point",
+  "value": 200
+ },
+ "NumLatEightSpKOne": {
+  "tex": "0.593",
+  "source": "r_lat sp-track1 8 dB",
+  "value": 0.5930649038461538
+ },
+ "NumLatEightSpKSixteen": {
+  "tex": "0.784",
+  "source": "r_lat sp-track16 8 dB",
+  "value": 0.7838822115384616
+ },
+ "NumLatEightSpfKOne": {
+  "tex": "0.772",
+  "source": "r_lat spf-track1 8 dB",
+  "value": 0.7718088942307694
+ },
+ "NumLatEightSpfKTwo": {
+  "tex": "0.793",
+  "source": "r_lat spf-track2 8 dB",
+  "value": 0.7933052884615384
+ },
+ "NumLatEightSpfKFour": {
+  "tex": "0.802",
+  "source": "r_lat spf-track4 8 dB",
+  "value": 0.8024338942307692
+ },
+ "NumLatEightTrack": {
+  "tex": "0.814",
+  "source": "m_main track 8 dB on the 200 r_lat frames",
+  "value": 0.8144230769230769
+ },
+ "NumLatEightSpKOneCi": {
+  "tex": "$-27.2\\%$\\,$[-33.5,-21.1]$",
+  "source": "r_lat sp-track1 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpKSixteenCi": {
+  "tex": "$-3.7\\%$\\,$[-6.3,-1.2]$",
+  "source": "r_lat sp-track16 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpKTwoCi": {
+  "tex": "$-8.3\\%$\\,$[-12.1,-4.9]$",
+  "source": "r_lat sp-track2 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpKFourCi": {
+  "tex": "$-5.8\\%$\\,$[-9.0,-2.9]$",
+  "source": "r_lat sp-track4 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpKEightCi": {
+  "tex": "$-4.3\\%$\\,$[-6.9,-1.9]$",
+  "source": "r_lat sp-track8 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpfKOneCi": {
+  "tex": "$-5.2\\%$\\,$[-8.1,-2.3]$",
+  "source": "r_lat spf-track1 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpfKTwoCi": {
+  "tex": "$-2.6\\%$\\,$[-4.4,-0.7]$",
+  "source": "r_lat spf-track2 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightSpfKFourCi": {
+  "tex": "$-1.5\\%$\\,$[-3.8,+0.9]$",
+  "source": "r_lat spf-track4 vs m_main track, 8 dB, 200 paired frames"
+ },
+ "NumLatEightBpTwoCi": {
+  "tex": "$+0.6\\%$\\,$[-1.3,+3.0]$",
+  "source": "m_main track Bp=2 vs Bp=1, 8 dB, 200 r_lat frames"
+ },
+ "NumLatTwelveSpKOne": {
+  "tex": "0.887",
+  "source": "r_lat sp-track1 12 dB",
+  "value": 0.8872415865384613
+ },
+ "NumLatTwelveSpKSixteen": {
+  "tex": "0.928",
+  "source": "r_lat sp-track16 12 dB",
+  "value": 0.9284675480769229
+ },
+ "NumLatTwelveSpfKOne": {
+  "tex": "0.920",
+  "source": "r_lat spf-track1 12 dB",
+  "value": 0.9202223557692306
+ },
+ "NumLatTwelveSpfKTwo": {
+  "tex": "0.925",
+  "source": "r_lat spf-track2 12 dB",
+  "value": 0.924639423076923
+ },
+ "NumLatTwelveSpfKFour": {
+  "tex": "0.928",
+  "source": "r_lat spf-track4 12 dB",
+  "value": 0.9281730769230768
+ },
+ "NumLatTwelveTrack": {
+  "tex": "0.900",
+  "source": "m_main track 12 dB on the 200 r_lat frames",
+  "value": 0.9001772836538461
+ },
+ "NumLatTwelveSpKOneCi": {
+  "tex": "$-1.4\\%$\\,$[-4.5,+1.5]$",
+  "source": "r_lat sp-track1 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpKSixteenCi": {
+  "tex": "$+3.1\\%$\\,$[+1.8,+4.8]$",
+  "source": "r_lat sp-track16 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpKTwoCi": {
+  "tex": "$+1.6\\%$\\,$[+0.01,+3.3]$",
+  "source": "r_lat sp-track2 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpKFourCi": {
+  "tex": "$+2.4\\%$\\,$[+0.8,+4.2]$",
+  "source": "r_lat sp-track4 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpKEightCi": {
+  "tex": "$+3.2\\%$\\,$[+1.9,+4.8]$",
+  "source": "r_lat sp-track8 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpfKOneCi": {
+  "tex": "$+2.2\\%$\\,$[+0.7,+3.9]$",
+  "source": "r_lat spf-track1 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpfKTwoCi": {
+  "tex": "$+2.7\\%$\\,$[+1.6,+4.3]$",
+  "source": "r_lat spf-track2 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveSpfKFourCi": {
+  "tex": "$+3.1\\%$\\,$[+1.8,+4.8]$",
+  "source": "r_lat spf-track4 vs m_main track, 12 dB, 200 paired frames"
+ },
+ "NumLatTwelveBpTwoCi": {
+  "tex": "$-0.5\\%$\\,$[-1.9,+1.2]$",
+  "source": "m_main track Bp=2 vs Bp=1, 12 dB, 200 r_lat frames"
+ },
+ "NumLatSixteenSpKOne": {
+  "tex": "0.939",
+  "source": "r_lat sp-track1 16 dB",
+  "value": 0.9393629807692306
+ },
+ "NumLatSixteenSpKSixteen": {
+  "tex": "0.941",
+  "source": "r_lat sp-track16 16 dB",
+  "value": 0.9405408653846152
+ },
+ "NumLatSixteenSpfKOne": {
+  "tex": "0.937",
+  "source": "r_lat spf-track1 16 dB",
+  "value": 0.9373016826923076
+ },
+ "NumLatSixteenSpfKTwo": {
+  "tex": "0.936",
+  "source": "r_lat spf-track2 16 dB",
+  "value": 0.9358293269230767
+ },
+ "NumLatSixteenSpfKFour": {
+  "tex": "0.938",
+  "source": "r_lat spf-track4 16 dB",
+  "value": 0.9378906249999999
+ },
+ "NumLatSixteenTrack": {
+  "tex": "0.917",
+  "source": "m_main track 16 dB on the 200 r_lat frames",
+  "value": 0.9168569711538461
+ },
+ "NumLatSixteenSpKOneCi": {
+  "tex": "$+2.5\\%$\\,$[+2.2,+2.9]$",
+  "source": "r_lat sp-track1 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpKSixteenCi": {
+  "tex": "$+2.6\\%$\\,$[+2.3,+3.2]$",
+  "source": "r_lat sp-track16 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpKTwoCi": {
+  "tex": "$+2.1\\%$\\,$[+1.9,+2.2]$",
+  "source": "r_lat sp-track2 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpKFourCi": {
+  "tex": "$+2.5\\%$\\,$[+2.2,+3.0]$",
+  "source": "r_lat sp-track4 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpKEightCi": {
+  "tex": "$+2.4\\%$\\,$[+2.0,+3.1]$",
+  "source": "r_lat sp-track8 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpfKOneCi": {
+  "tex": "$+2.2\\%$\\,$[+2.1,+2.3]$",
+  "source": "r_lat spf-track1 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpfKTwoCi": {
+  "tex": "$+2.1\\%$\\,$[+1.9,+2.2]$",
+  "source": "r_lat spf-track2 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenSpfKFourCi": {
+  "tex": "$+2.3\\%$\\,$[+1.8,+3.0]$",
+  "source": "r_lat spf-track4 vs m_main track, 16 dB, 200 paired frames"
+ },
+ "NumLatSixteenBpTwoCi": {
+  "tex": "$-2.3\\%$\\,$[-2.3,-2.2]$",
+  "source": "m_main track Bp=2 vs Bp=1, 16 dB, 200 r_lat frames"
+ },
+ "NumCgKEightAtEight": {
+  "tex": "$-0.3\\%$\\,$[-2.1,+1.6]$",
+  "source": "r_cg K=8, 8 dB, 200 frames paired with m_main"
+ },
+ "NumCgKSixteenAtEight": {
+  "tex": "$-0.4\\%$\\,$[-2.2,+1.3]$",
+  "source": "r_cg K=16, 8 dB, 200 frames paired with m_main"
+ },
+ "NumCgKEightAtTwelve": {
+  "tex": "$-0.03\\%$\\,$[-0.2,+0.1]$",
+  "source": "r_cg K=8, 12 dB, 200 frames paired with m_main"
+ },
+ "NumCgKSixteenAtTwelve": {
+  "tex": "$-0.03\\%$\\,$[-1.4,+1.3]$",
+  "source": "r_cg K=16, 12 dB, 200 frames paired with m_main"
+ },
+ "NumCgKEightAtSixteen": {
+  "tex": "$-0.02\\%$\\,$[-0.1,+0.0]$",
+  "source": "r_cg K=8, 16 dB, 200 frames paired with m_main"
+ },
+ "NumCgKSixteenAtSixteen": {
+  "tex": "$-0.02\\%$\\,$[-0.1,+0.0]$",
+  "source": "r_cg K=16, 16 dB, 200 frames paired with m_main"
+ },
+ "NumCxFrames": {
+  "tex": "100",
+  "source": "frames of the operation counts (first r_nmse frames, in r_cg)",
+  "value": 100
+ },
+ "NumCxDetDirectMin": {
+  "tex": "1084",
+  "source": "tab_cx direct detection, M cmult/block, min over SNR",
+  "value": 1084.1436979200005
+ },
+ "NumCxDetDirectMax": {
+  "tex": "1206",
+  "source": "tab_cx direct detection, max over SNR",
+  "value": 1205.6107417600008
+ },
+ "NumCxDetCgMax": {
+  "tex": "4.65",
+  "source": "tab_cx CG detection K=16, max over SNR",
+  "value": 4.64448
+ },
+ "NumCxCgRatio": {
+  "tex": "250",
+  "source": "direct / CG detection, min over SNR",
+  "value": 250.28641943788432
+ },
+ "NumCxRestMin": {
+  "tex": "12",
+  "source": "refit + re-acquisition (direct), min",
+  "value": 11.824225279999997
+ },
+ "NumCxRestMax": {
+  "tex": "16",
+  "source": "refit + re-acquisition (direct), max",
+  "value": 16.136248799999997
+ },
+ "NumCxTotalRatio": {
+  "tex": "53",
+  "source": "whole receiver, direct / CG K=16, min over SNR",
+  "value": 53.69164220245501
+ },
+ "NumCgMaxAbsPct": {
+  "tex": "0.72\\%",
+  "source": "max |mean throughput change| over K_cg and SNR (tab_cx)",
+  "value": 0.7102272727272707
+ }
+}

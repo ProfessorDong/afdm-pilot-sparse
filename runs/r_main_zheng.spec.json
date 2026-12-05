@@ -1,0 +1,140 @@
+{
+ "name": "r_main_zheng",
+ "trials": 200,
+ "procs": 18,
+ "seed0": 1,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 0,
+   "trials": 200,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 2,
+   "trials": 200,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "trials": 200,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 6,
+   "trials": 200,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "trials": 200,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 3.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "trials": 200,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 3.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "trials": 200,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 3.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 14,
+   "trials": 200,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 3.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "trials": 200,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 3.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "trials": 200,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "zh_noise": "post",
+   "receivers": [
+    "zheng"
+   ]
+  }
+ ],
+ "note": "re-run of the zheng rows of r_main_add (same frames) with the re-tuned noise-only variant (zheng_post.py)",
+ "code_sha": "978ed116e3695dd94e4eb72a9c76c505b82d88eaff611371679a78ec6625173c"
+}

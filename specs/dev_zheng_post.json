@@ -1,0 +1,694 @@
+{
+ "name": "dev_zheng_post",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "zh_noise": "post"
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.1,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.2,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.1,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.2,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.6,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.6,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.6,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.7,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.6,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.6,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.6,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "receivers": [
+    "zheng"
+   ]
+  }
+ ]
+}

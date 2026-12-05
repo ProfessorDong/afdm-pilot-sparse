@@ -1,0 +1,106 @@
+{
+ "name": "dev_excl",
+ "trials": 60,
+ "procs": 18,
+ "seed0": 940001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 12,
+   "tp_dk": 0.1,
+   "tp_dl": 0.0,
+   "excl": "window",
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "tp_dk": 0.1,
+   "tp_dl": 0.0,
+   "excl": "aperture",
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "tp_dk": 0.2,
+   "tp_dl": 0.0,
+   "excl": "window",
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "tp_dk": 0.2,
+   "tp_dl": 0.0,
+   "excl": "aperture",
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "tp_dk": 0.4,
+   "tp_dl": 0.0,
+   "excl": "window",
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "tp_dk": 0.4,
+   "tp_dl": 0.0,
+   "excl": "aperture",
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "excl": "window",
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "excl": "aperture",
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "excl": "window",
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "excl": "aperture",
+   "receivers": [
+    "track"
+   ]
+  }
+ ],
+ "code_sha": "74ae4d1da80b4583bb81e46e6fb62c08bd37bea1fcfe5de36eee8decbc014a05"
+}

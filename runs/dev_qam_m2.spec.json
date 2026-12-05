@@ -1,0 +1,138 @@
+{
+ "name": "dev_qam_m2",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 925001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "mod": "16qam"
+ },
+ "grid": [
+  {
+   "snr_db": 10,
+   "spf_eps": 0.2,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "spf_eps": 0.3,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "spf_eps": 0.5,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "spf_eps": 1.0,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 18,
+   "spf_eps": 0.2,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 18,
+   "spf_eps": 0.3,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 18,
+   "spf_eps": 0.5,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 18,
+   "spf_eps": 1.0,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "spf_eps": 0.2,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "spf_eps": 0.3,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "spf_eps": 0.5,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "spf_eps": 1.0,
+   "spf_M": 2,
+   "receivers": [
+    "spf-track2",
+    "spf-track4"
+   ]
+  }
+ ],
+ "note": "16-QAM first-block superimposed pilot: M = 2 won at 10, 18 and 24 dB (dev_qam_m), so eps and K are re-optimized with M = 2 on the same held-out seeds (coordinate search, as dev_spf_m8 for QPSK)",
+ "code_sha": "62eeb8ae3c87e58c8ebb41d0df51985462dfea8ce875acf7d06f68d8a1b01557"
+}

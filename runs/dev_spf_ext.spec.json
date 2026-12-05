@@ -1,0 +1,59 @@
+{
+ "name": "dev_spf_ext",
+ "trials": 40,
+ "procs": 8,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "spf_eps": 0.7,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "spf_eps": 0.85,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 0.7,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 0.85,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  }
+ ],
+ "code_sha": "74ae4d1da80b4583bb81e46e6fb62c08bd37bea1fcfe5de36eee8decbc014a05"
+}

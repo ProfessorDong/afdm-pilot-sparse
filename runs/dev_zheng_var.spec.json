@@ -1,0 +1,153 @@
+{
+ "name": "dev_zheng_var",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 981001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "nmse": true
+ },
+ "note": "held-out: Zheng et al. LMMSE variants (noise after the first iteration, prior) at the evaluated eps/M; seeds 930001+ are outside every evaluation range",
+ "grid": [
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "lemma2",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "ls",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "lemma2",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "ls",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "lemma2",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "ls",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "lemma2",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "lmmse",
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 20,
+   "zh_noise": "post",
+   "zh_prior": "ls",
+   "receivers": [
+    "zheng"
+   ]
+  }
+ ],
+ "code_sha": "b873377c9c56dc3674913dc0c0dabad6bf9069c80528cd3137a89a9c06563048"
+}

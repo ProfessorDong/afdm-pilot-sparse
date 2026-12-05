@@ -1,0 +1,320 @@
+{
+ "name": "dev_zheng_post_kgrid",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "zh_noise": "post"
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.1,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.2,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.3,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.4,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.4,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.4,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.6,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.6,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.6,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 1,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.7,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 2.0,
+   "receivers": [
+    "zheng"
+   ]
+  }
+ ],
+ "code_sha": "978ed116e3695dd94e4eb72a9c76c505b82d88eaff611371679a78ec6625173c"
+}

@@ -1,0 +1,369 @@
+{
+ "name": "dev_chan",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 930001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 0.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 0.0,
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 0.25,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 0.25,
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 0.5,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 0.5,
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 1.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 1.0,
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 2.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 2.0,
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 5.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cluster",
+   "asa_deg": 5.0,
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-a",
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-a",
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-b",
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-b",
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-c",
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-c",
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-d",
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-d",
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-e",
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "cdl-e",
+   "window": 4,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 50.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 50.0,
+   "model_rho": true,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 50.0,
+   "window": 6,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 10.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 10.0,
+   "model_rho": true,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 10.0,
+   "window": 6,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 2.0,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 2.0,
+   "model_rho": true,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "channel": "hst",
+   "hst_dmin": 2.0,
+   "window": 6,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "die_frac": 0.25,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "die_frac": 0.25,
+   "window": 6,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "die_frac": 0.25,
+   "window": 8,
+   "reacq_every": 1,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "die_frac": 0.5,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "ptrack4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "die_frac": 0.5,
+   "window": 6,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "die_frac": 0.5,
+   "window": 8,
+   "reacq_every": 1,
+   "receivers": [
+    "track"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "name": "dev_ref",
+ "trials": 40,
+ "procs": 4,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "receivers": [
+    "genie",
+    "track"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "name": "diag_qam_sp",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 925001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "mod": "16qam"
+ },
+ "grid": [
+  {
+   "snr_db": 14,
+   "spt_eps": 0.2,
+   "spt_M": 2,
+   "sp_acq_blocks": 16,
+   "receivers": [
+    "genie",
+    "genie-sp",
+    "sp-track"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "spt_eps": 0.3,
+   "spt_M": 1,
+   "sp_acq_blocks": 16,
+   "receivers": [
+    "genie",
+    "genie-sp",
+    "sp-track"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "spt_eps": 0.5,
+   "spt_M": 1,
+   "sp_acq_blocks": 4,
+   "receivers": [
+    "genie",
+    "genie-sp",
+    "sp-track"
+   ]
+  }
+ ],
+ "note": "Diagnostic, 16-QAM development channels: perfect CSI on the superimposed frame (genie-sp) against the superimposed pilot + tracker, at the held-out picks used by r_qam at 14, 20 and 24 dB. Is the loss of sp-track with 16-QAM from channel estimation or from the frame?"
+}

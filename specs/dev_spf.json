@@ -1,0 +1,268 @@
+{
+ "name": "dev_spf",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "spf_eps": 0.1,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "spf_eps": 0.2,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "spf_eps": 0.3,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "spf_eps": 0.5,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 4,
+   "spf_eps": 1.0,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 0.1,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 0.2,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 0.3,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 0.5,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "spf_eps": 1.0,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "spf_eps": 0.1,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "spf_eps": 0.2,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "spf_eps": 0.3,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "spf_eps": 0.5,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "spf_eps": 1.0,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "spf_eps": 0.1,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "spf_eps": 0.2,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "spf_eps": 0.3,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "spf_eps": 0.5,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "spf_eps": 1.0,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "spf_eps": 0.1,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "spf_eps": 0.2,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "spf_eps": 0.3,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "spf_eps": 0.5,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "spf_eps": 1.0,
+   "spf_M": 1,
+   "receivers": [
+    "spf-track1",
+    "spf-track2",
+    "spf-track4"
+   ]
+  }
+ ]
+}

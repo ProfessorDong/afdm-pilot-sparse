@@ -1,0 +1,43 @@
+{
+ "name": "r_cx_cg",
+ "trials": 100,
+ "procs": 18,
+ "seed0": 1,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 8,
+   "det": "cg",
+   "cg_iters": 16,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "det": "cg",
+   "cg_iters": 16,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "det": "cg",
+   "cg_iters": 16,
+   "receivers": [
+    "track"
+   ]
+  }
+ ],
+ "note": "Table IV, CG detector (K_cg = 16): as r_cx, on the first 100 frames of r_cg (decisions must equal r_cg's)."
+}

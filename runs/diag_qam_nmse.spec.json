@@ -1,0 +1,42 @@
+{
+ "name": "diag_qam_nmse",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 925001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "mod": "16qam",
+  "nmse": true
+ },
+ "grid": [
+  {
+   "snr_db": 20,
+   "spt_eps": 0.3,
+   "spt_M": 1,
+   "sp_acq_blocks": 16,
+   "receivers": [
+    "track",
+    "sp-track"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "spt_eps": 0.5,
+   "spt_M": 1,
+   "sp_acq_blocks": 4,
+   "receivers": [
+    "track",
+    "sp-track"
+   ]
+  }
+ ],
+ "note": "Diagnostic, 16-QAM development channels (same seeds as diag_qam_sp): channel NMSE of the proposed receiver and of the superimposed pilot + tracker at the r_qam configurations. Similar NMSE with far more block errors would point to the pilot left on the data by the estimation error.",
+ "code_sha": "62eeb8ae3c87e58c8ebb41d0df51985462dfea8ce875acf7d06f68d8a1b01557"
+}

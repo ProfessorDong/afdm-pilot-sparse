@@ -1,0 +1,41 @@
+{
+ "name": "r_cx",
+ "trials": 100,
+ "procs": 18,
+ "seed0": 1,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4
+ },
+ "grid": [
+  {
+   "snr_db": 8,
+   "nmse": true,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "nmse": true,
+   "receivers": [
+    "track"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "nmse": true,
+   "receivers": [
+    "track"
+   ]
+  }
+ ],
+ "note": "Table IV, direct detector: the proposed receiver alone on the first 100 frames of r_nmse/m_main at 8, 12 and 16 dB (same seeds, same random stream: its decisions must equal r_nmse's), re-run to record the added operation counters (Gauss-Newton QR/projection/normal equations, second FFT of the delay derivative, re-acquisition residual evaluations).",
+ "code_sha": "6459fd729b1931b89a08372102327f09685fb9624d387bbc2cfb92552ad86bc5"
+}

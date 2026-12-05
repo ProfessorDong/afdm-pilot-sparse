@@ -1,0 +1,100 @@
+{
+ "name": "dev_qamscan",
+ "trials": 20,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "mod": "16qam"
+ },
+ "grid": [
+  {
+   "snr_db": 6,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 8,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 10,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 12,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 14,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 16,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 18,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  },
+  {
+   "snr_db": 24,
+   "receivers": [
+    "genie",
+    "track",
+    "conv-da",
+    "genie-conv"
+   ]
+  }
+ ]
+}
