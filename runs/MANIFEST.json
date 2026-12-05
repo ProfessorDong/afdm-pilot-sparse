@@ -1,5 +1,5 @@
 {
- "commit": "b13f855563a7b236cee486ab5b70feef197aeebc",
+ "commit": "b5f520daa9e7078ee721bf3a9a502e7db08171de",
  "uncommitted_changes": false,
  "environment": {
   "python": "3.12.13",
@@ -6138,6 +6138,7 @@
   "tab_nmse.tex": "94598976eb2a910dc9d399d1a54d0cb5ef22926429ce8565347167d485aac36c",
   "tab_paired.tex": "e4dbd4e8a843bc4da75335c213fdd1f3bca01a3e1456f666202de26507cd2505",
   "tab_params.tex": "6953f2fa72e1b5751493d5fdd2395576259f1e913c3fd11c3e6abf6913cc3756",
+  "tab_qam.tex": "0e17978d4212d6d856cb7737b9e223cc16f2c0cee4325eee4c8cf49ad61bf103",
   "tab_receivers.tex": "6b751461d9c27642055d02b4cc0fd42fa93788dc1cccd792ddde0fbf96544569",
   "tab_receivers_v2.tex": "5215a228af7dde7542a11cb7b204dbc44705ec3b62fba50697d575f5f6489675",
   "tab_related.tex": "7515ffd00790634d9595b8c83502fbf4f2fbaac1a25bdd3ee471bb993f451952",
@@ -6366,5 +6367,5 @@
    "mismatched": 0
   }
  },
- "manuscript_pdf_sha256": "aebc8b016fc0f2312c5b4f32860e5506acd431ddc8ef27b78b650be9259508a2"
+ "manuscript_pdf_sha256": "bc17832ce2a19541ac8c7bf1961659a20af1996b728e64eae8bbcbe78e2babce"
 }
