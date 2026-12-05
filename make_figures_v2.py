@@ -116,7 +116,7 @@ def fig_anatomy(seed=115344443, point=5):
         tex.append(r"\addplot[black!60, densely dashed, forget plot] coordinates {(-0.5,%.6g) (%d.5,%.6g)};" % (k, B - 1, k) + "\n")
     pts = [(b, k) for b, ks in enumerate(d["traj_k"]) for k in ks if lo < k < hi]
     tex.append(r"\addplot[only marks, mark=*, mark size=1.3pt, red!80!black] coordinates {%s};" % coords(*zip(*pts)) + "\n")
-    tex.append(r"\node[font=\scriptsize, anchor=north east, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt, align=right] at (axis cs:%d.4,%.4f) {true Doppler shifts dashed\\CRC failures shaded};" % (B - 1, hi) + "\n")
+    tex.append(r"\node[font=\scriptsize, anchor=north east, inner sep=1pt, align=right] at (axis cs:%d.4,%.4f) {true Doppler shifts dashed\\CRC failures shaded};" % (B - 1, hi) + "\n")
     tex.append("\\end{axis}\n")
     rho = 10 * np.log10(np.asarray(d["rho_pred"]))
     med = 10 * np.log10(np.median(np.array([x["diag-track"]["rho_pred"] for x in allr]), axis=0))
