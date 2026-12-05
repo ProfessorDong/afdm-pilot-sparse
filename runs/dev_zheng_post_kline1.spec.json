@@ -1,0 +1,40 @@
+{
+ "name": "dev_zheng_post_kline1",
+ "trials": 40,
+ "procs": 18,
+ "seed0": 920001,
+ "seed_by": "snr",
+ "base": {
+  "B": 16,
+  "Bp": 1,
+  "coded": true,
+  "decision": "decoded",
+  "P_max": 8,
+  "frac_delay": true,
+  "reacq_every": 4,
+  "zh_noise": "post"
+ },
+ "grid": [
+  {
+   "snr_db": 4,
+   "zh_eps": 0.3,
+   "zh_M": 2,
+   "zh_iters": 30,
+   "zh_k": 1.0,
+   "receivers": [
+    "zheng"
+   ]
+  },
+  {
+   "snr_db": 20,
+   "zh_eps": 0.5,
+   "zh_M": 4,
+   "zh_iters": 30,
+   "zh_k": 1.0,
+   "receivers": [
+    "zheng"
+   ]
+  }
+ ],
+ "code_sha": "bb133966bcfd3956ddebbc43534a0eaca5610e7f8044843caba9a243587bacc1"
+}

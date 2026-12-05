@@ -34,7 +34,7 @@ SWEEPS = ["m_main", "m_two", "m_mismatch", "m_robust", "m_frame", "dev_policy", 
           "r_cx", "r_cx_cg", "diag_ptrack_sched",
           # held-out check of the noise variance in the Zheng et al. LMMSE weights after the first iteration,
           # and the re-tuning and re-evaluation that followed (zheng_post.py)
-          "dev_zheng_var", "dev_zheng_post_iter", "dev_zheng_post", "dev_zheng_post_k", "dev_zheng_post_kgrid",
+          "dev_zheng_var", "dev_zheng_post_iter", "dev_zheng_post", "dev_zheng_post_k", "dev_zheng_post_kgrid", "dev_zheng_post_kline1",
           "diag_zheng_frac_post", "diag_zheng_int_post", "r_main_zheng", "r_nmse_zheng"]
 FIELDS = ("err", "blerr", "goodbits")
 

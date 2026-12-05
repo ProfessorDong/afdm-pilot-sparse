@@ -115,6 +115,10 @@ ZH_EPS = {4: (0.1, 0.2, 0.3, 0.4, 0.5), 8: (0.1, 0.2, 0.3, 0.4, 0.5), 12: (0.1, 
 ZH_LADDER = (0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9)   # boundary extensions step along this ladder
 ZH_M = (1, 2, 4)                                      # M = 4: the largest M dividing N with disjoint pilot windows
 ZH_K = (2.0, 3.0, 4.0)                                # threshold coefficient; 3 is the published value
+ZH_K_LADDER = (0.0, 1.0, 2.0, 3.0, 4.0, 5.0)         # line search of k in steps of 1 (k = 0 keeps every cell).
+# Rule added on 2026-12-05, before its sweeps ran: a k on the edge of the values tried at its (eps, M) is
+# extended like every other grid (zh_k_line); if k moves, one coordinate step re-tunes (eps, M) at the new k
+# and the line search repeats there. Ties within 0.1% keep the incumbent.
 
 
 def zh_tune_sweeps():
@@ -199,6 +203,61 @@ def zh_pick_k(picks, iters):
     return out
 
 
+def zh_k_means(s, e, M, iters):
+    """Mean held-out throughput at (s, eps, M) for every k tried there, over every Zheng tuning sweep (a frame that
+    two sweeps ran at the same point counts once: same seed, same configuration, same result)."""
+    acc = defaultdict(dict)
+    for name in zh_tune_sweeps() + ["dev_zheng_post_k"]:
+        for g, r in _complete_rows(name) or []:
+            if (g["snr_db"], g["zh_eps"], g["zh_M"]) == (s, e, M):
+                assert g["zh_noise"] == ZH_NOISE and g["zh_iters"] == iters, (name, g)
+                acc[g.get("zh_k", 3.0)][r["seed"]] = tp(r, "zheng")
+    return {k: float(np.mean(list(v.values()))) for k, v in acc.items()}
+
+
+def zh_k_line(s, e, M, k, iters):
+    """Line search of k at (s, eps, M) from the incumbent k along ZH_K_LADDER: move to the better neighbor if it
+    beats the incumbent by more than 0.1%, until neither does. Returns (k, means, neighbors still to run)."""
+    while True:
+        means = zh_k_means(s, e, M, iters)
+        i = ZH_K_LADDER.index(k)
+        nb = [ZH_K_LADDER[j] for j in (i - 1, i + 1) if 0 <= j < len(ZH_K_LADDER)]
+        missing = [x for x in nb if x not in means]
+        if missing:
+            return k, means, missing
+        better = [x for x in nb if means[x] > means[k] * (1 + 1e-3)]
+        if not better:
+            return k, means, []
+        k = max(better, key=means.get)
+
+
+def zh_k_settle(out, iters):
+    """Apply the k line search at every tuning SNR (at most three rounds of line search + coordinate step).
+    Updates out in place; returns the runs still needed ({snr: ...}), empty when every choice is settled."""
+    todo = {}
+    for s in TUNE:
+        for _ in range(3):
+            e, M, k = out[s]["zh_eps"], out[s]["zh_M"], out[s]["zh_k"]
+            k2, means, missing = zh_k_line(s, e, M, k, iters)
+            out[s]["k_line"] = {f"{x:g}": v for x, v in sorted(means.items())}
+            if missing:
+                todo[s] = {"zh_eps": e, "zh_M": M, "zh_k": missing}
+                break
+            if k2 == k:
+                break
+            acc_k = zh_grid(k2, iters)
+            if any((s, x, m) not in acc_k for x in ZH_EPS[s] for m in ZH_M):
+                todo[s] = {"grid_at_k": k2}
+                break
+            _, info, nxt = zh_pick_point(acc_k, s)
+            assert not nxt, f"{s} dB (k = {k2}): pick on the edge of the eps grid; extend it ({nxt})"
+            out[s].update(info)
+            out[s]["zh_k"] = k2
+        else:
+            raise SystemExit(f"{s} dB: k not settled after three rounds")
+    return todo
+
+
 def pick_zheng():
     iters, chk = zh_pick_iters()
     assert iters is not None, "dev_zheng_post_iter incomplete"
@@ -219,6 +278,9 @@ def pick_zheng():
             out[s] = info
         out[s]["zh_k"] = ks[s]
         out[s]["k_check"] = ks[f"tp_{s}"]
+    todo = zh_k_settle(out, iters)
+    if todo:
+        out["to_run"] = todo                      # zheng_post.py stage E runs these, then calls pick_zheng again
     out["iteration_check_12dB_eps0.5_M4"] = chk
     out["zh_iters"] = iters
     out["zh_noise"] = ZH_NOISE
@@ -302,5 +364,6 @@ if __name__ == "__main__":
     for k, f in parts.items():
         if not only or k in only:
             res[k] = f()
+    assert not (res.get("zheng") or {}).get("to_run"), f"Zheng et al. not settled: {res['zheng']['to_run']}"
     json.dump(res, open(RUNS / "pick_v4.json", "w"), indent=1, default=float)
     print(json.dumps(res, indent=1, default=float))

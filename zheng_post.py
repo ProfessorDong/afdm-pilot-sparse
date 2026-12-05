@@ -13,8 +13,12 @@ pick_v4.py (pick_zheng and its helpers) before any of these sweeps ran; this dri
      diag_zheng_frac/int, archived in runs/superseded/), r_main_zheng (r_main_add, 200 frames per SNR) and
      r_nmse_zheng (r_nmse, 100 frames per SNR).
 
+  E. threshold edge (rule added 2026-12-05 before its sweeps ran; pick_v4.zh_k_line): where k lies on the edge
+     of the values tried at its (eps, M), a line search along ZH_K_LADDER (dev_zheng_post_kline<n>) and, where k
+     moves, a coordinate step of (eps, M) at the new k (dev_zheng_post_kgrid<snr>_k<k>); then D for the new picks.
+
 Every sweep runs through run_sweep.py (or diag_grid.py for the integer-grid diagnostic) as a subprocess with one
-BLAS thread per worker. Usage: python zheng_post.py [stage ...]   (default: A B C D)
+BLAS thread per worker. Usage: python zheng_post.py [stage ...]   (default: A B C D; E settles the threshold, then D again)
 """
 import json
 import os
@@ -148,6 +152,31 @@ def stage_d():
         run(new)
 
 
+
+def stage_e(iters):
+    """Settle the threshold coefficient (pick_v4.zh_k_settle): run the line-search points and coordinate steps it
+    asks for until it asks for none."""
+    import importlib
+    import pick_v4
+    for n in range(1, 7):
+        importlib.reload(pick_v4)
+        todo = pick_v4.pick_zheng().get("to_run")
+        if not todo:
+            log("E: every threshold choice is settled")
+            return
+        log(f"E{n}: to run {todo}")
+        line = [(s, t) for s, t in sorted(todo.items()) if "zh_k" in t]
+        if line:
+            name = f"dev_zheng_post_kline{n}"
+            write_spec(name, [{"snr_db": s, "zh_eps": t["zh_eps"], "zh_M": t["zh_M"], "zh_iters": iters, "zh_k": k,
+                               "receivers": ["zheng"]} for s, t in line for k in t["zh_k"]])
+            run(name)
+        for s, t in sorted(todo.items()):
+            if "grid_at_k" in t:
+                k = t["grid_at_k"]
+                tune(f"dev_zheng_post_kgrid{s}_k{k:g}".replace(".", "p"), [s], iters, k, lambda x: pick_v4.ZH_EPS[x])
+    raise SystemExit("stage E: threshold not settled after six rounds")
+
 if __name__ == "__main__":
     stages = sys.argv[1:] or ["A", "B", "C", "D"]
     sys.path.insert(0, str(ROOT))
@@ -161,6 +190,8 @@ if __name__ == "__main__":
         stage_b(it)
     if "C" in stages:
         stage_c(it)
+    if "E" in stages:
+        stage_e(it)
     if "D" in stages:
         stage_d()
     log("zheng_post: all requested stages done")

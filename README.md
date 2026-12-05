@@ -107,7 +107,7 @@ python run_sweep.py specs/dev_qam_sp.json    # 16-QAM superimposed pilots, held-
 python run_sweep.py specs/dev_comb.json      # overhead-matched OFDM comb pilot block, held-out check
 python run_sweep.py specs/dev_excl.json      # re-acquisition over the whole aperture, held-out ablation
 python run_sweep.py specs/dev_zheng_var.json # Zheng et al.: noise variance in their LMMSE iterations, held-out
-python zheng_post.py A B C                   # Zheng et al., held-out: iterations, then (eps, M), then threshold k
+python zheng_post.py A B C E                 # Zheng et al., held-out: iterations, (eps, M), threshold k (stepped at its edges)
 python pick_v4.py                            # every held-out choice -> runs/pick_v4.json
 python run_sweep.py specs/r_main_add.json    # added receivers on the m_main channels (paired)
 python run_sweep.py specs/r_main_spf.json    #   first-block pilot at 8 and 10 dB with M = 2
