@@ -1,5 +1,5 @@
 {
- "commit": "66414d458703440239ce9119b18dba39c66d0627",
+ "commit": "b9cfee29a16fc09fc1f99cf3362a82fce6030fc3",
  "uncommitted_changes": false,
  "environment": {
   "python": "3.12.13",
@@ -5935,6 +5935,26 @@
     }
    ]
   },
+  "dev_zheng_post_kline1": {
+   "sha256": "38d69f8996e2a78d9466a82a509db49c8bb9fb5575e4e24d6f3270caa31b6169",
+   "spec_sha256": "99841a3295650eaddc12e29424bafbdccd351ece8af559587b07ca4d91691c5e",
+   "records": 80,
+   "failed_total": 0,
+   "points": [
+    {
+     "point": 0,
+     "attempted": 40,
+     "completed": 40,
+     "failed": 0
+    },
+    {
+     "point": 1,
+     "attempted": 40,
+     "completed": 40,
+     "failed": 0
+    }
+   ]
+  },
   "diag_zheng_frac_post": {
    "sha256": "827ece4157f24063736c0552c41d0bea1f84ee44f65dcee02ae2337d5c4d911b",
    "spec_sha256": "5224e33427e9fd8d0949c54572c6e598a149cc1ed1a318c9cfdd2d16b6071613",
@@ -6085,12 +6105,12 @@
   "paired.json": "9230fc9b8aeda5616d68aa7396b402e08dd9df743561efb42b2f33407ba4769f",
   "tune_v2_choice.json": "01b2a8fbac40bb99b82e95769dc99e3b3b4579c956bcb1f14c9a5df96124a74c",
   "tune_v5_choice.json": "d1b988184d6bef42ca917d352af0fadafd174045091edbd8970c4166ea399606",
-  "pick_v4.json": "e8fada13f789a7d13afc2fbca08b0cf2a384e874ac15d45d3f7fa2ff70234ba9",
+  "pick_v4.json": "bd7cbeb10de7ce027b95255d2abe98f581032ef9534278bc326f7d1385d7870f",
   "forest_v2.json": "1230459d571d0f86589c258eaa4420f8faa44615c5e8ee0634a1179da37f695e",
   "physical_mapping.json": "68d2a9ef172b5cdab7a60556cb56a20480e48203939f165eadb5b79e2c624113",
   "fig_main_meta.json": "6b126e54510d6df3085bbd5df67c39eb4b3a4f817fb9c8117c129308ada164ba",
   "fig_diag_meta.json": "35971cfd91005c11a329a77f8c968a7206f268a58d46e2362339a0c6644e640d",
-  "REPLAY.json": "21894ca276a06243ba30045e2d3f4746da33a402876de820cf389348708d002d",
+  "REPLAY.json": "ecfd12932727176fcedb85e6e24fad3760c5c316a2fe3ee9e943f432257aa4a4",
   "superseded/pick_v4_before_zheng_post.json": "f15251b38de10703362d26617940a93e0f3ef9c8c34bbe9c7d5adfabeb28b3a4"
  },
  "outputs": {
@@ -6119,10 +6139,10 @@
   "tab_paired.tex": "e4dbd4e8a843bc4da75335c213fdd1f3bca01a3e1456f666202de26507cd2505",
   "tab_params.tex": "6953f2fa72e1b5751493d5fdd2395576259f1e913c3fd11c3e6abf6913cc3756",
   "tab_receivers.tex": "6b751461d9c27642055d02b4cc0fd42fa93788dc1cccd792ddde0fbf96544569",
-  "tab_receivers_v2.tex": "f2126cb24743d4a22f493e6e2aa1ce3344d801a2d680bc003d7a2702a05f122d",
+  "tab_receivers_v2.tex": "5215a228af7dde7542a11cb7b204dbc44705ec3b62fba50697d575f5f6489675",
   "tab_related.tex": "7515ffd00790634d9595b8c83502fbf4f2fbaac1a25bdd3ee471bb993f451952",
   "tab_robust.tex": "0cf357408924612ad8364ecfd9cd7c6764481b04f2d8496cb51fe45bf4796347",
-  "tab_tuning.tex": "401786421e3ccb879abc5493db4fa6d73e1146ea41a0cf97408d1971f2b563a6"
+  "tab_tuning.tex": "9a6eb25b291d79aec0424a0b5ec2f12bf63a911a7ef2543a3cd21650fee14da4"
  },
  "replay": {
   "m_main": {
@@ -6340,7 +6360,11 @@
   "r_nmse_zheng": {
    "replayed": 6,
    "mismatched": 0
+  },
+  "dev_zheng_post_kline1": {
+   "replayed": 2,
+   "mismatched": 0
   }
  },
- "manuscript_pdf_sha256": "99adce39dfdddecaa0a3275d4b1a9fb1664e047b57ebdfccfd1e5b34e81fb13c"
+ "manuscript_pdf_sha256": "8561ccbfe0e66af0637cbdb2e0bdc43a93362eded3804c72174e323f26a07db0"
 }
