@@ -148,6 +148,18 @@
   "source": "pick_v3 sp at 8 dB: chosen (largest) iteration count",
   "value": 20
  },
+ "NumSpItEdgeSnr": {
+  "tex": "8",
+  "source": "tune_v5_choice sp: tuning SNRs whose choice is the largest iteration count (20)"
+ },
+ "NumTuneCeilFrom": {
+  "tex": "16",
+  "source": "tuning SNRs at which a QPSK choice decodes every block of its held-out frames (0.9423 bit/s/Hz): [16, 20]"
+ },
+ "NumQamSpExtSnrs": {
+  "tex": "18 and 24",
+  "source": "dev_qam_sp_ext: SNRs at which the 16-QAM grid of the pilot in every block was extended"
+ },
  "NumZhItTpZero": {
   "tex": "0.163",
   "source": "held-out zheng throughput, 0 iterations, 12 dB",
@@ -1306,6 +1318,20 @@
   "tex": "$+4.7\\%$",
   "source": "r_qam track vs spf-track, max over [16, 18, 20, 24]",
   "value": 4.6502069752121455
+ },
+ "NumQamPtrackParTo": {
+  "tex": "16",
+  "source": "r_qam: paired 95% interval of track vs ptrack4 includes zero at [14, 16] (from the crossing, 14 dB); track ahead at [18, 20, 24]"
+ },
+ "NumQamSpNmseEvalGapMin": {
+  "tex": "0.9",
+  "source": "r_qam_nmse (100 frames per SNR): median NMSE of sp-track over track (dB), min over (20, 24)",
+  "value": 0.9397316328829695
+ },
+ "NumQamSpNmseEvalGapMax": {
+  "tex": "4.3",
+  "source": "r_qam_nmse (100 frames per SNR): median NMSE of sp-track over track (dB), max over (20, 24)",
+  "value": 4.281850872899293
  },
  "NumNmseFrames": {
   "tex": "100",

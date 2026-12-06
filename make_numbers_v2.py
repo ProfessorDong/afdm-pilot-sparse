@@ -186,6 +186,22 @@ def results_tuning():
     put("NumSpItGainPct", f"${100 * (np.mean([a[k] for k in s]) / np.mean([b[k] for k in s]) - 1):+.1f}\\%$",
         f"tune_v2-v6 sp at 8 dB: {c8['K_or_iters']} vs 16 iterations, eps {c8['eps']}, M {c8['M']}, {len(s)} paired frames")
     put("NumSpItMax", c8["K_or_iters"], "pick_v3 sp at 8 dB: chosen (largest) iteration count")
+    # Supplement S-X, typed there as results until 2026-12-05: where a choice lay on an edge of its grid
+    ch = json.load(open(RUNS / "tune_v5_choice.json"))["choice"]
+    itmax = max(k[3] for k in d3 if k[0] == "sp")
+    edge = sorted(int(x) for x, v in ch["sp"].items() if v["K_or_iters"] == itmax)
+    assert edge == [8], f"S-X describes only 8 dB, where NumSpItGainPct is measured: {edge}"
+    put("NumSpItEdgeSnr", f"{edge[0]}", f"tune_v5_choice sp: tuning SNRs whose choice is the largest iteration count ({itmax})")
+    P4c = json.load(open(RUNS / "pick_v4.json"))
+    full = 16 * max(max(r["track"]["goodbits"]) for r in _by_snr("m_main", bp=1)[20].values()) / (16 * 520)
+    picks = [(int(x), v["tp"]) for g in ("sp_track", "sp_track_ll", "sp") for x, v in ch[g].items()]
+    picks += [(int(x), v["tp"]) for g in ("spf", "zheng") for x, v in P4c[g].items() if x.isdigit()]
+    ceil = sorted({x for x, t in picks if abs(t - full) < 1e-9})
+    assert ceil and ceil == [x for x in sorted({x for x, _ in picks}) if x >= ceil[0]], ("ceiling reached at", ceil)
+    put("NumTuneCeilFrom", f"{ceil[0]}", f"tuning SNRs at which a QPSK choice decodes every block of its held-out frames ({full:.4f} bit/s/Hz): {ceil}")
+    ext = sorted({g["snr_db"] for g in json.load(open(RUNS / "dev_qam_sp_ext.spec.json"))["grid"]})
+    put("NumQamSpExtSnrs", " and ".join(str(x) for x in ext) if len(ext) == 2 else ", ".join(map(str, ext[:-1])) + " and " + str(ext[-1]),
+        "dev_qam_sp_ext: SNRs at which the 16-QAM grid of the pilot in every block was extended")
     words = {0: "Zero", 3: "Three", 12: "Twelve", 20: "Twenty", 40: "Forty"}
     for k, w in words.items():
         if k in chk:
@@ -827,6 +843,26 @@ def results_qam():
     rs = [100 * (tp[s]["track"] / tp[s]["spf-track"] - 1) for s in hi2]
     put("NumQamOverSpfHiMin", min(rs), f"r_qam track vs spf-track, min over {hi2}", "${:+.1f}\\%$")
     put("NumQamOverSpfHiMax", max(rs), f"r_qam track vs spf-track, max over {hi2}", "${:+.1f}\\%$")
+    # Sec. VI-E and Conclusion: from the per-block crossing, periodic pilots (K = 4) stay on par (paired 95% interval
+    # of track vs ptrack4 includes zero) up to NumQamPtrackParTo dB, the proposed receiver is ahead above it, and
+    # periodic pilots are never clearly ahead there (descriptive)
+    par, ahead = [], []
+    for s in (x for x in snrs if x >= c):
+        rows = list(A[s].values())
+        m, lo, hh, n = _rel([_tpf(r, "track") for r in rows], [_tpf(r, "ptrack4") for r in rows])
+        assert hh > 0, f"periodic pilots clearly ahead at {s} dB, above the per-block crossing"
+        (par if lo <= 0 else ahead).append(s)
+    assert par and all(s > max(par) for s in ahead), (par, ahead)
+    put("NumQamPtrackParTo", f"{max(par)}", f"r_qam: paired 95% interval of track vs ptrack4 includes zero at {par} (from the crossing, {c} dB); track ahead at {ahead}")
+    # Sec. VI-E: median channel NMSE of the superimposed pilot in every block above that of the proposed receiver, on the
+    # first frames of r_qam (r_qam_nmse, decisions checked equal), at the SNRs of the held-out perfect-CSI comparison
+    from make_figures_v2 import _qam_nmse
+    _, nfr, st = _qam_nmse("r_qam_nmse", "r_qam")
+    gs = (20, 24)
+    gap = [10 * np.log10(st["sp-track"][s][1] / st["track"][s][1]) for s in gs]
+    assert min(gap) > 0, gap
+    put("NumQamSpNmseEvalGapMin", min(gap), f"r_qam_nmse ({nfr} frames per SNR): median NMSE of sp-track over track (dB), min over {gs}", "{:.1f}")
+    put("NumQamSpNmseEvalGapMax", max(gap), f"r_qam_nmse ({nfr} frames per SNR): median NMSE of sp-track over track (dB), max over {gs}", "{:.1f}")
 
 
 def results_nmse():
