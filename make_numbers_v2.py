@@ -80,7 +80,10 @@ def analytic():
     put("NumDelayDriftNs", v * frame / c * 1e9, "HSR mapping: largest delay change over a frame", "{:.1f}", rnd="up")
     put("NumSamplePeriodUs", 1e6 / (N * df), "HSR mapping: sample period 1/(N df)", "{:.2f}")
     # an equal-power pair 0.1 apart in Doppler as a two-ray cluster: |phi(beta)| = |cos(pi dk beta)|,
-    # one-step error P_c (1 - |phi|^2) relative to the noise at 12 dB, P_c = 1 (the pair is the channel)
+    # one-step error P_c (1 - |phi|^2) relative to the noise at 12 dB, P_c = 1 (the pair is the channel).
+    # Sec. VI-H uses this (and NumJointPairTwoDb) to explain the throughput dip of m_two, so the dip must lie at 0.1
+    dip = json.load(open(RUNS / "numbers.json"))["NumTwoMinDk"]["value"]
+    assert dip == "0.1", f"m_two has its throughput dip at dk = {dip}; Sec. VI-H and these macros assume 0.1"
     rp = 10 ** 1.2 * np.sin(np.pi * 0.1 * beta) ** 2
     put("NumPairCohDb", 10 * np.log10(rp), "Prop. coherence for a two-ray pair, dk=0.1, 12 dB", "{:.1f}")
     # Sec. VI-H: a two-component fit is not bound by this floor. The joint benchmark of the same pair (checks.joint_rho:
@@ -283,6 +286,10 @@ def results_mcheck():
                 if m > best.get(s, (0.0, 1))[0] * (1 + 1e-12) + 1e-12:
                     best[s] = (m, M)
             wins = {s: M for s, (m, M) in best.items() if M > 1}
+            # the supplement: the one-chirp search chose pilot-only blocks (eps = 1) at every SNR (the M check runs at
+            # those choices), and the final choice is a single pilot-only block (K_f = 1, eps = 1) at every SNR
+            assert {g["spf_eps"] for g in S2["grid"] if "spf_eps" in g} == {1.0}, "one-chirp 16-QAM first-block choice"
+            assert all(v["eps"] == 1.0 and v["K"] == 1 for v in P4["qam"]["first"].values()), "final 16-QAM first-block choice"
             if wins:
                 (Mw,) = set(wins.values())
                 put("NumQamSpfMWinSnrs", _and_list(sorted(wins)), f"{ext}: SNRs where M = {Mw} had the highest mean at the M = 1 choice")
@@ -406,7 +413,7 @@ def results_diag_grid():
         ok = np.mean([b > 0 for r in rows for b in r["zheng"]["goodbits"]])
         put(f"NumZh{tag}BlockPct", 100 * ok, f"{name}: zheng, share of the {sum(nb)} data blocks decoded, {g['snr_db']} dB", "{:.0f}\\%")
         v = [x for r in rows for x in r.get("nmse-zheng", []) if x is not None]
-        put(f"NumZh{tag}NmseDb", 10 * np.log10(np.mean(v)), f"{name}: zheng channel NMSE (dB), {g['snr_db']} dB", "\\ensuremath{{{:.1f}}}")
+        put(f"NumZh{tag}NmseDb", 10 * np.log10(np.mean(v)), f"{name}: zheng mean channel NMSE (dB), {g['snr_db']} dB", "\\ensuremath{{{:.1f}}}")
     if len(seen) == 2:
         assert seen[0] == seen[1], "integer and fractional runs share the SNR and the seeds"
     if seen:
@@ -478,8 +485,8 @@ def results_qam_diag():
 
 def results_zheng_var():
     """Held-out check (dev_zheng_var): which noise variance the LMMSE weights of Zheng et al. use after the first
-    iteration, which their eq. (29) leaves open. It compares the effective-noise variance of their Lemma 2 (data
-    counted as noise, zh_noise "lemma2") with the noise variance alone ("post"), as their threshold (21) assumes
+    iteration. Their eq. (29) keeps the effective-noise variance of their Lemma 2 (data counted as noise, zh_noise
+    "lemma2"); the check compares it with the noise variance alone ("post"), as their threshold (21) assumes
     after the first iteration, at the (eps, M, iterations) of each SNR before the re-tuning
     (runs/superseded/pick_v4_before_zheng_post.json). Paired by seed at each SNR."""
     from make_figures_v2 import complete
@@ -834,7 +841,7 @@ def results_nmse():
     put("NumNmseFrames", nfr.pop(), "r_nmse frames per SNR", "{:d}")
     # every estimator that refits fractional paths on decoded data (all but the single-shot and the
     # integer-grid estimator of Zheng et al.): largest distance of its median NMSE from 12 dB upward to the
-    # error of the circular delay model with the true path parameters (NumCircMisDb, m_mismatch)
+    # error of the band-limited delay model with the true path parameters (NumCircMisDb, m_mismatch)
     floor = json.load(open(RUNS / "numbers.json"))["NumCircMisDb"]["value"]
     dev = max(abs(10 * np.log10(np.median([x for r in A[s].values() for x in r["nmse-" + rx] if x is not None])) - floor)
               for rx in ("conv-da", "sp", "sp-track", "track", "ptrack4", "spf-track", "ofdm-comb") for s in A if s >= 12)

@@ -101,8 +101,8 @@ def pick_spf():
 
 
 # ---- Zheng et al.: re-tuned on 2026-12-03 with noise-only LMMSE weights after the first iteration ----------------
-# Their eq. (29) leaves the noise variance of the later iterations open. The first evaluation kept the effective-
-# noise variance of their Lemma 2 (data counted as noise, Config.zh_noise "lemma2"); the held-out check dev_zheng_var
+# Their eq. (29) keeps the effective-noise variance of their Lemma 2 (data counted as noise, Config.zh_noise "lemma2")
+# in the later iterations, whereas their threshold (21) assumes the detected data removed. The first evaluation used eq. (29); the held-out check dev_zheng_var
 # found the noise-only reading ("post"), which their threshold (21) assumes after the first iteration, better at
 # 8 and 12 dB and never significantly worse. All choices below are made on held-out frames by rules fixed before
 # the sweeps ran (zheng_post.py runs the stages; this function re-derives every decision from the recorded rows).

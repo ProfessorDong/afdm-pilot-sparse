@@ -273,7 +273,7 @@
  },
  "NumZhIntNmseDb": {
   "tex": "\\ensuremath{-30.3}",
-  "source": "diag_zheng_int_post: zheng channel NMSE (dB), 20 dB",
+  "source": "diag_zheng_int_post: zheng mean channel NMSE (dB), 20 dB",
   "value": -30.320811671331956
  },
  "NumZhFracBlockPct": {
@@ -283,7 +283,7 @@
  },
  "NumZhFracNmseDb": {
   "tex": "\\ensuremath{-7.2}",
-  "source": "diag_zheng_frac_post: zheng channel NMSE (dB), 20 dB",
+  "source": "diag_zheng_frac_post: zheng mean channel NMSE (dB), 20 dB",
   "value": -7.192394949135697
  },
  "NumZhDiagSnr": {

@@ -218,5 +218,9 @@
  "dev_zheng_post_kline1": {
   "replayed": 2,
   "mismatched": []
+ },
+ "r_qam_nmse": {
+  "replayed": 8,
+  "mismatched": []
  }
 }

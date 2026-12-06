@@ -131,6 +131,8 @@ runs/superseded/*
 !runs/dev_zheng_post_kgrid.spec.json
 !runs/dev_zheng_post_kline1.jsonl
 !runs/dev_zheng_post_kline1.spec.json
+!runs/r_qam_nmse.jsonl
+!runs/r_qam_nmse.spec.json
 !runs/diag_zheng_frac_post.jsonl
 !runs/diag_zheng_frac_post.spec.json
 !runs/diag_zheng_int_post.jsonl

@@ -114,6 +114,7 @@ python run_sweep.py specs/r_main_spf.json    #   first-block pilot at 8 and 10 d
 python run_sweep.py specs/r_ss_main.json     #   single-shot baseline, refit kept inside the pilot window
 python run_sweep.py specs/r_chan.json        # clustered, 3GPP CDL, high-speed-train geometry, path deaths
 python run_sweep.py specs/r_qam.json         # 16-QAM
+python run_sweep.py specs/r_qam_nmse.json    #   channel NMSE: its receivers on its first 100 frames per SNR
 python run_sweep.py specs/r_nmse.json        # channel NMSE of every estimator, operation counts
 python run_sweep.py specs/r_ss_nmse.json     #   single-shot baseline as in r_ss_main
 python run_sweep.py specs/r_lat.json         # throughput versus acquisition latency

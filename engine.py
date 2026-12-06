@@ -97,9 +97,10 @@ class Config:
     zh_iters: int = 3               # Zheng et al. iterations
     zh_M: int = 1                   # Zheng et al. pilot chirps
     zh_eps: float = 0.2             # Zheng et al. pilot fraction
-    zh_noise: str = "lemma2"        # Zheng et al. LMMSE noise after the first iteration: "lemma2" (data still counted,
-                                    # as evaluated) or "post" (noise only: the detected data are cancelled, as their eq. (21) assumes)
-    zh_prior: str = "lmmse"         # Zheng et al. gain prior: "lmmse" (C_h = I/|grid|, as evaluated) or "ls" (no prior, their App. C)
+    zh_noise: str = "lemma2"        # Zheng et al. LMMSE noise after the first iteration: "lemma2" (their eq. (29): the
+                                    # covariance of Lemma 2, data still counted) or "post" (noise only: the detected data are
+                                    # cancelled, as their eq. (21) assumes; the evaluated configuration, see pick_v4.ZH_NOISE)
+    zh_prior: str = "lmmse"         # Zheng et al. gain prior: "lmmse" (C_h = I/|grid|, evaluated) or "ls" (no prior, their App. C)
 
 
 def make_system(cfg: Config) -> MBAFDM:
